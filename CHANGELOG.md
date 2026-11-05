@@ -1,5 +1,12 @@
 # Cambios
 
+## 1.2.0 — 2026-11-06
+
+- Nombre e ID del paquete: Edgerunners — Mission Kit (`edgerunners-mission-kit`).
+- Migración de referencias, rutas, marcas de importación y ajustes guardados; conserva los IDs y las modificaciones del DJ.
+- Retirada de la carpeta anterior de compendios únicamente si está vacía.
+- Mismo contenido y mecánicas de la 1.1.1. Auditoría independiente en Foundry 12.343, RED v0.92.4 y motor 0.5.1: 927 objetos válidos, 48 ataques y 1.331 enlaces correctos.
+
 ## 1.1.1 — 2026-11-05 (P03F, prueba real en producción)
 
 - **Rol activo de los actores (CA-26):** las fichas importadas mostraban vacío el recuadro «Rol». RED solo lo rellena cuando se añade un rol a un actor que ya existe. Ahora los 21 actores con rol traen definido su rol activo.

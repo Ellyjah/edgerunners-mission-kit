@@ -1,5 +1,5 @@
 {
-  "edition": "P03F-claude",
+  "edition": "P03G-identity",
   "privacyModel": "Native Foundry permissions, as explicitly selected by owner",
   "additionalEncryption": false,
   "serverAuthorizationExtension": false,
@@ -14,9 +14,9 @@
   "productionEngineAtLastCheck": "0.5.1",
   "mechanicalDataChanged": true,
   "requiredSystem": "cyberpunk-red-core >= v0.92.4 (no maximum, director's decision)",
-  "privateHeaderFallbackRemoved": true,
+  "headerFallbackRemoved": true,
   "contentDevelopmentComplete": true,
-  "version": "1.1.1",
+  "version": "1.2.0",
   "auditFindingsFixed": [
     "CA-20",
     "CA-21",
@@ -27,5 +27,6 @@
     "I-3",
     "CA-26"
   ],
-  "preparationWindow": true
+  "preparationWindow": true,
+  "identityMigration": true
 }

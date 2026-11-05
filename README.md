@@ -1,6 +1,6 @@
-# Edgerunners — Mission Kit privado
+# Edgerunners — Mission Kit
 
-> **Repositorio privado con contenido comercial.** No hacerlo público ni compartirlo fuera de la mesa.
+> **Contenido para uso de esta mesa.** No hacerlo público ni compartirlo fuera de la mesa.
 
 Módulo de Foundry VTT con el Mission Kit de Cyberpunk Edgerunners adaptado a Cyberpunk RED completo y al motor `edgerunners-2070`. Incluye:
 - los dos manuales;
@@ -23,3 +23,7 @@ Módulo de Foundry VTT con el Mission Kit de Cyberpunk Edgerunners adaptado a Cy
    - Repetir la importación no duplica nada y conserva los cambios del DJ.
 
 Encontrarás más detalles en `INSTALL.txt`, y los cambios de cada versión en `CHANGELOG.md`.
+
+## Actualización a 1.2.0
+
+El paquete pasa a llamarse `edgerunners-mission-kit`. Con Foundry detenido, guarda una copia de seguridad y sustituye la carpeta anterior por la nueva. Conserva la activación del paquete en la configuración del mundo. La migración incluida traslada enlaces, imágenes y ajustes sin recrear documentos ni reiniciar los personajes. Para mundos con el paquete desactivado, el administrador debe ejecutar la migración durante el mantenimiento o activar el paquete con sus dependencias.

@@ -1,11 +1,11 @@
 {
-  "id": "edgerunners-mission-kit-private",
-  "title": "Edgerunners — Mission Kit privado",
-  "version": "1.1.1",
-  "description": "Mission Kit privado: dos manuales, Karaoke Night y The Jacket, arsenal nativo, pregenerados, PNJ y escenas. Selector de importación al activar. Biblioteca con permisos nativos de Foundry.",
+  "id": "edgerunners-mission-kit",
+  "title": "Edgerunners — Mission Kit",
+  "version": "1.2.0",
+  "description": "Mission Kit: dos manuales, Karaoke Night y The Jacket, arsenal nativo, pregenerados, PNJ y escenas. Selector de importación al activar. Biblioteca con permisos nativos de Foundry.",
   "authors": [
     {
-      "name": "Proyecto privado del director"
+      "name": "Proyecto del director"
     }
   ],
   "compatibility": {
@@ -135,7 +135,7 @@
   ],
   "packFolders": [
     {
-      "name": "Edgerunners — Mission Kit privado",
+      "name": "Edgerunners — Mission Kit",
       "sorting": "m",
       "color": "#8f2738",
       "packs": [

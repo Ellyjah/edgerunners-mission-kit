@@ -1,5 +1,5 @@
-EDGERUNNERS — MISSION KIT PRIVADO 1.1.1
-Contenido comercial privado: no publicar ni compartir fuera de la mesa.
+EDGERUNNERS — MISSION KIT 1.2.0
+Contenido para uso de esta mesa: no publicar ni compartir fuera de la mesa.
 
 Requisitos
 - Foundry VTT 12 (probado en 12.343).
@@ -7,7 +7,7 @@ Requisitos
 - Módulo Edgerunners 2070 (edgerunners-2070) 0.5.1 o posterior, con libWrapper.
 
 Instalación
-1. Descomprime la carpeta edgerunners-mission-kit-private dentro de Data/modules.
+1. Descomprime la carpeta edgerunners-mission-kit dentro de Data/modules.
 2. Activa el módulo en el mundo y recarga. Al iniciar, el DJ verá la ventana «Preparar Mission Kit».
 3. Marca las partes que quieras importar (manuales, pregenerados, arsenal, Karaoke Night, The Jacket); admite varias a la vez.
    La ventana también se abre desde Configuración del módulo → «Abrir el selector de importación» o con el botón «Preparar Mission Kit» de la pestaña de ajustes.

@@ -1,5 +1,6 @@
-const ID='edgerunners-mission-kit-private',ENGINE='edgerunners-2070';
-const owned=d=>d?.flags?.['private-source']?.module===ID;
+import {migrateIdentity} from './identity.js';
+const ID='edgerunners-mission-kit',ENGINE='edgerunners-2070';
+const owned=d=>d?.flags?.['mission-kit-source']?.module===ID;
 let importing=false;
 
 // Parts the GM can select in the preparation window (multiple selection).
@@ -35,11 +36,11 @@ async function prepareLoadedWeapons(actor){
 }
 
 async function resolveCreated(collection,data,options={}){
- const before=new Set(collection.map(d=>d.id)),key=data.flags['private-source'].key;
+ const before=new Set(collection.map(d=>d.id)),key=data.flags['mission-kit-source'].key;
  const returned=await collection.documentClass.create(data,{keepEmbeddedIds:true,cprIsMigrating:true,...options});
  if(returned)return returned;
  for(let i=0;i<50;i++){
-  const candidates=collection.filter(d=>!before.has(d.id)&&owned(d)&&d.flags['private-source'].key===key);
+  const candidates=collection.filter(d=>!before.has(d.id)&&owned(d)&&d.flags['mission-kit-source'].key===key);
   if(candidates.length===1)return candidates[0];if(candidates.length>1)throw Error('Importación ambigua: '+data.name);
   await new Promise(r=>setTimeout(r,100));
  }
@@ -48,21 +49,21 @@ async function resolveCreated(collection,data,options={}){
 
 async function folder(type,section,parent=null){
  const key='folder:'+type+':'+section;
- const current=game.folders.find(f=>f.type===type&&owned(f)&&f.flags['private-source'].key===key);
+ const current=game.folders.find(f=>f.type===type&&owned(f)&&f.flags['mission-kit-source'].key===key);
  if(current)return current;
- return Folder.create({name:section,type,folder:parent?.id??null,color:'#8f2738',sorting:'m',flags:{'private-source':{module:ID,key}}});
+ return Folder.create({name:section,type,folder:parent?.id??null,color:'#8f2738',sorting:'m',flags:{'mission-kit-source':{module:ID,key}}});
 }
 
 export async function prepareCharacter(actor,policy){
  if(!game.user.isGM||!owned(actor)||actor.type!=='character')throw Error('Se requiere un PJ del Kit y permiso de DJ.');
- const h=actor.flags['private-source'].humanitySetup;if(!h)return;
+ const h=actor.flags['mission-kit-source'].humanitySetup;if(!h)return;
  if(!['therapy','creation'].includes(policy))throw Error('Elige la Humanidad inicial.');
  // Creation mode is installation metadata written after import, never a runtime
  // state copied from an active character into the library definition.
  for(const i of actor.items.filter(i=>i.flags?.[ENGINE]?.capabilities?.some(c=>c.type==='neuroport')))
   await i.setFlag(ENGINE,'install',{mode:'creation',at:game.time.worldTime});
  const value=policy==='therapy'?h.maximum:h.afterMeanLoss;
- await actor.update({'system.derivedStats.humanity.max':h.maximum,'system.derivedStats.humanity.value':value,'system.stats.emp.value':Math.max(0,Math.floor(value/10)),'flags.private-source.humanityPolicy':policy});
+ await actor.update({'system.derivedStats.humanity.max':h.maximum,'system.derivedStats.humanity.value':value,'system.stats.emp.value':Math.max(0,Math.floor(value/10)),'flags.mission-kit-source.humanityPolicy':policy});
  await actor.setMaxHumanity();
  if(actor.system.derivedStats.humanity.max!==h.maximum)throw Error('Revisar el límite de Humanidad de '+actor.name);
 }
@@ -89,16 +90,16 @@ export async function importBundle(options={}){
   for(const[type,packName,collection]of specs){
    const root=await folder(type,'Edgerunners · Mission Kit');const pack=game.packs.get(ID+'.'+packName);if(!pack)throw Error('Compendio no disponible: '+packName);
    for(const original of await pack.getDocuments()){
-    const provenance=original.flags['private-source']||{},key=provenance.key;
+    const provenance=original.flags['mission-kit-source']||{},key=provenance.key;
     if(!key)throw Error('Documento sin procedencia: '+original.name);
     if(type==='Actor'&&!sel.has(actorGroup(key)))continue;
     if(type==='Scene'){const g=sceneGroup(provenance);if(g==='generic'?!adventures.length:!sel.has(g))continue;}
-    const previous=collection.find(d=>owned(d)&&d.flags['private-source'].key===key);
+    const previous=collection.find(d=>owned(d)&&d.flags['mission-kit-source'].key===key);
     if(previous){report.preserved[type]=(report.preserved[type]||0)+1;if(type==='JournalEntry')entries.set(key,previous);continue;}
     const group=type==='Actor'?actorGroup(key):null;
     const section=type==='Actor'?({pregens:'01 · Pregenerados',karaoke:'02 · Karaoke Night · PNJ',jacket:'03 · The Jacket · PNJ'}[group]):pack.metadata.label;
     const targetFolder=await folder(type,section,root),data=original.toObject();delete data._id;delete data._stats;
-    data.folder=targetFolder.id;data.ownership={default:0};data.flags['private-source'].module=ID;data.flags['private-source'].importedFrom=original.uuid;
+    data.folder=targetFolder.id;data.ownership={default:0};data.flags['mission-kit-source'].module=ID;data.flags['mission-kit-source'].importedFrom=original.uuid;
     if(type==='Scene'){data.active=false;data.navigation=false;data.ownership={default:0};}
     const result=await resolveCreated(collection,data);report.created[type]=(report.created[type]||0)+1;
     if(type==='Actor'){await prepareLoadedWeapons(result);if(result.type==='character')await prepareCharacter(result,humanity);}
@@ -106,10 +107,10 @@ export async function importBundle(options={}){
    }
   }
   // Link imported scenes to their adventure journal; shared scenes go to the first selected adventure.
-  const entryFor=a=>entries.get(ADVENTURE_ENTRY[a])??game.journal.find(j=>owned(j)&&j.flags['private-source'].key===ADVENTURE_ENTRY[a]);
+  const entryFor=a=>entries.get(ADVENTURE_ENTRY[a])??game.journal.find(j=>owned(j)&&j.flags['mission-kit-source'].key===ADVENTURE_ENTRY[a]);
   const label=game.packs.get(ID+'.escenas').metadata.label;
   for(const scene of game.scenes.filter(s=>owned(s)&&s.folder?.name===label&&!s.journal)){
-   const g=sceneGroup(scene.flags['private-source']);const a=g==='generic'?adventures[0]:g;
+   const g=sceneGroup(scene.flags['mission-kit-source']);const a=g==='generic'?adventures[0]:g;
    const entry=a&&sel.has(a)?entryFor(a):null;if(entry)await scene.update({journal:entry.id});
   }
   ui.notifications.info('Mission Kit preparado. Se han conservado los documentos que ya existían.');return report;
@@ -117,11 +118,11 @@ export async function importBundle(options={}){
 }
 
 function importedParts(){
- const from=(d,pack)=>owned(d)&&d.flags['private-source'].importedFrom?.startsWith('Compendium.'+ID+'.'+pack+'.');
+ const from=(d,pack)=>owned(d)&&d.flags['mission-kit-source'].importedFrom?.startsWith('Compendium.'+ID+'.'+pack+'.');
  const has=(coll,test)=>coll.some(test);
  return{
   reglas:has(game.journal,j=>from(j,'reglas')),manual:has(game.journal,j=>from(j,'manual')),
-  pregens:has(game.actors,a=>from(a,'actores')&&actorGroup(a.flags['private-source'].key)==='pregens'),
+  pregens:has(game.actors,a=>from(a,'actores')&&actorGroup(a.flags['mission-kit-source'].key)==='pregens'),
   arsenal:has(game.items,i=>from(i,'objetos')),
   karaoke:has(game.journal,j=>from(j,'karaoke')),jacket:has(game.journal,j=>from(j,'jacket'))
  };
@@ -165,14 +166,14 @@ export function openPreparation(){
 function displayAliases(sheet,html){
  const document=sheet.actor??sheet.item;if(!owned(document)&&!owned(document?.parent))return;
  const aliases=new Map();
- for(const item of sheet.actor?.items??[sheet.item]){const label=item?.flags?.['private-source']?.displayName;if(label)aliases.set(item.name,label);}
+ for(const item of sheet.actor?.items??[sheet.item]){const label=item?.flags?.['mission-kit-source']?.displayName;if(label)aliases.set(item.name,label);}
  const root=html[0]??html;const walker=documentOwner(root).createTreeWalker(root,NodeFilter.SHOW_TEXT);let node;
  while(node=walker.nextNode()){if(['SCRIPT','STYLE','TEXTAREA','OPTION'].includes(node.parentElement?.tagName))continue;const text=node.nodeValue.trim();if(aliases.has(text))node.nodeValue=node.nodeValue.replace(text,aliases.get(text));}
 }
 function documentOwner(root){return root.ownerDocument??document;}
 Hooks.on('renderActorSheet',displayAliases);Hooks.on('renderItemSheet',displayAliases);
 Hooks.on('getActorSheetHeaderButtons',(sheet,buttons)=>{
- const a=sheet.actor;if(!game.user.isGM||a.pack||!owned(a)||a.type!=='character'||a.flags['private-source'].humanityPolicy)return;
+ const a=sheet.actor;if(!game.user.isGM||a.pack||!owned(a)||a.type!=='character'||a.flags['mission-kit-source'].humanityPolicy)return;
  buttons.unshift({label:'Preparar PJ',class:'mission-kit-character',icon:'fas fa-user-check',onclick:()=>new Dialog({title:'Humanidad inicial · '+a.name,content:'<p>El folio no indica Humanidad. Elige la adaptación inicial antes de jugar.</p>',buttons:{therapy:{label:'Terapia previa',callback:()=>prepareCharacter(a,'therapy')},creation:{label:'Pérdidas medias',callback:()=>prepareCharacter(a,'creation')}},default:'creation'}).render(true)});
 });
 Hooks.on('renderSettings',(_app,html)=>{
@@ -183,8 +184,9 @@ Hooks.once('init',()=>{
  game.settings.register(ID,'showOnStart',{name:'Mostrar el selector de importación al iniciar',hint:'Abre al DJ la ventana «Preparar Mission Kit» al cargar el mundo. Se desmarca al importar o al pedir que no vuelva a mostrarse, y se vuelve a marcar si se desactiva el módulo.',scope:'world',config:true,type:Boolean,default:true});
  game.settings.registerMenu(ID,'preparation',{name:'Preparar Mission Kit',label:'Abrir el selector de importación',hint:'Elige qué partes del Kit importar al mundo: manuales, aventuras, pregenerados y arsenal. Admite varias a la vez.',icon:'fas fa-book-open',type:MissionKitPreparation,restricted:true});
 });
-Hooks.once('ready',()=>{
- game.modules.get(ID).api=Object.freeze({openPreparation,importBundle,prepareCharacter,parts:PARTS.map(p=>p.id)});
+Hooks.once('ready',async()=>{
+ if(game.user.isGM&&game.user===game.users.activeGM)await migrateIdentity();
+ game.modules.get(ID).api=Object.freeze({openPreparation,importBundle,prepareCharacter,parts:PARTS.map(p=>p.id),migrateIdentity});
  if(game.user.isGM&&game.user===game.users.activeGM&&game.settings.get(ID,'showOnStart'))openPreparation();
 });
 // When the GM disables the module, ask again on the next activation.
