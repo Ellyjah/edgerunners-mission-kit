@@ -16,7 +16,7 @@
   "requiredSystem": "cyberpunk-red-core >= v0.92.4 (no maximum, director's decision)",
   "privateHeaderFallbackRemoved": true,
   "contentDevelopmentComplete": true,
-  "version": "1.1.0",
+  "version": "1.1.1",
   "auditFindingsFixed": [
     "CA-20",
     "CA-21",
@@ -24,7 +24,8 @@
     "CA-23",
     "CA-24",
     "CA-25",
-    "I-3"
+    "I-3",
+    "CA-26"
   ],
   "preparationWindow": true
 }

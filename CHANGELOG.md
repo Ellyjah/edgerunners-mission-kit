@@ -1,5 +1,11 @@
 # Cambios
 
+## 1.1.1 — 2026-11-05 (P03F, prueba real en producción)
+
+- **Rol activo de los actores (CA-26):** las fichas importadas mostraban vacío el recuadro «Rol». RED solo lo rellena cuando se añade un rol a un actor que ya existe. Ahora los 21 actores con rol traen definido su rol activo.
+- **Rol de red de los netrunners (CA-26):** Bluescreen, Netrunner enemigo y Rocky Erikson traen también su rol de red, para que las acciones de red nativas de RED no pidan configurarlo antes de usarlas.
+- Probado en la V12 real: activación y desactivación desde el gestor de módulos, con dependencias y recarga.
+
 ## 1.1.0 — 2026-11-05 (P03F)
 
 Corrige los hallazgos de la auditoría de la 1.0.0 y añade un selector de importación. Lo preparó Claude por orden del director, con Codex no disponible.

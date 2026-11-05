@@ -435,7 +435,7 @@
   "canvas-owned-token-final.json",
   "fresh-import.json"
  ],
- "version": "1.1.0",
+ "version": "1.1.1",
  "completeMeaning": "Complete private content bundle and playable actor/catalog import; independent acceptance pending",
  "completeNativeTextConversion": false,
  "counts": {
