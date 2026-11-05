@@ -1,0 +1,35 @@
+<form class="mk-prep" autocomplete="off">
+  <header class="mk-head">
+    <h2>Mission Kit · Preparación</h2>
+    <p>Selecciona las partes que quieres importar al mundo. Puedes marcar varias a la vez. Si repites la importación, se conservan los documentos que ya existen y tus cambios.</p>
+  </header>
+  <fieldset class="mk-parts">
+    <legend>Partes del Kit</legend>
+    {{#each parts}}
+    <label class="mk-part{{#if spoiler}} mk-spoiler{{/if}}">
+      <input type="checkbox" name="parts.{{id}}" {{#if checked}}checked{{/if}}>
+      <span class="mk-text">
+        <span class="mk-name">{{label}}{{#if imported}} <em class="mk-done">ya en el mundo</em>{{/if}}</span>
+        <span class="mk-hint">{{hint}}</span>
+      </span>
+    </label>
+    {{/each}}
+    <div class="mk-quick">
+      <button type="button" data-action="all"><i class="fas fa-check-double"></i> Marcar todo</button>
+      <button type="button" data-action="none"><i class="fas fa-square"></i> Desmarcar todo</button>
+    </div>
+  </fieldset>
+  <fieldset class="mk-humanity">
+    <legend>Humanidad inicial de los pregenerados</legend>
+    <select name="humanity">
+      <option value="creation" selected>Descontar pérdidas medias de instalación</option>
+      <option value="therapy">Máximo recuperable · terapia previa</option>
+    </select>
+  </fieldset>
+  <p class="mk-note">Después asigna cada PJ a su jugador y concreta con el grupo lengua materna, vida pasada y elecciones de rol. Todo se importa con permisos solo para el DJ.</p>
+  <label class="mk-again"><input type="checkbox" name="hideOnStart"> No volver a mostrar al iniciar (se puede abrir desde la configuración del módulo)</label>
+  <footer class="mk-buttons">
+    <button type="submit"><i class="fas fa-file-import"></i> Importar selección</button>
+    <button type="button" data-action="later"><i class="fas fa-clock"></i> Ahora no</button>
+  </footer>
+</form>

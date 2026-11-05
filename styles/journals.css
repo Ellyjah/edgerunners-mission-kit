@@ -1,0 +1,26 @@
+.cpr-private-page{max-width:68ch;margin:auto;line-height:1.55;padding:.6rem}
+.cpr-private-page h2,.cpr-private-page h3{margin-top:1.4em}
+.cpr-private-page .source{font-size:.85em;border-top:1px solid #888;padding-top:.6em}
+.cpr-private-page aside{border-left:3px solid #8f2738;padding:.3em 1em;margin:1em 0}
+
+.cpr-private-page figure {margin: 1em 0;}
+.cpr-private-page figure img {max-width:100%; height:auto; border:0;}
+.cpr-private-page .role-portrait {float:right; width:30%; margin:0 0 1em 1.3em;}
+.cpr-private-page .role-portrait img {max-height:500px; object-fit:contain;}
+.cpr-private-page .source {clear:both;}
+.cpr-private-page table {width:100%; border-collapse:collapse; table-layout:auto;}
+.cpr-private-page caption {text-align:left; font-weight:bold; margin:.8em 0;}
+.cpr-private-page th, .cpr-private-page td {padding:.5em; border:1px solid #777; vertical-align:top;}
+.cpr-private-page th {background:#333; color:#fff;}
+.cpr-private-page td ul {margin:0; padding-left:1.2em;}
+.cpr-private-page .creation-guide > li {margin-bottom:1.5em;}
+
+.cpr-private-page .handbook-art {max-width:30rem;margin:1em auto;}
+.cpr-private-page .handbook-art-portrait {float:right;width:42%;max-width:18rem;margin:.4em 0 1em 1em;}
+.cpr-private-page .handbook-art-wide {clear:both;}
+.cpr-private-page .handbook-art img {display:block;max-height:30rem;margin:auto;object-fit:contain;}
+.cpr-private-page .handbook-source-text h2 {clear:both;}
+.cpr-private-page .handbook-source-text h4 {font-size:1rem;line-height:1.3;margin:1em 0 .4em;}
+.cpr-private-page .handbook-source-text h4::before,.cpr-private-page .handbook-source-text h4::after {content:none;}
+
+.cpr-private-page .kit-source-table {table-layout:fixed;width:100%;} .cpr-private-page td {overflow-wrap:anywhere;vertical-align:top;} .cpr-private-page .kit-source-table td p {margin:.3em;} .cpr-private-page .kit-reference-card {border:1px solid #8f2738;padding:1em;margin:1em 0;clear:both;} .cpr-private-page .kit-profile-transcription {clear:both;}

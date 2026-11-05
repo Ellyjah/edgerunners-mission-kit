@@ -1,0 +1,160 @@
+{
+  "id": "edgerunners-mission-kit-private",
+  "title": "Edgerunners — Mission Kit privado",
+  "version": "1.1.0",
+  "description": "Mission Kit privado: dos manuales, Karaoke Night y The Jacket, arsenal nativo, pregenerados, PNJ y escenas. Selector de importación al activar. Biblioteca con permisos nativos de Foundry.",
+  "authors": [
+    {
+      "name": "Proyecto privado del director"
+    }
+  ],
+  "compatibility": {
+    "minimum": "12",
+    "verified": "12.343",
+    "maximum": "12"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "cyberpunk-red-core",
+        "type": "system",
+        "compatibility": {
+          "minimum": "v0.92.4",
+          "verified": "v0.92.4"
+        }
+      }
+    ],
+    "requires": [
+      {
+        "id": "edgerunners-2070",
+        "type": "module",
+        "compatibility": {
+          "minimum": "0.5.1",
+          "verified": "0.5.1"
+        }
+      }
+    ]
+  },
+  "packs": [
+    {
+      "name": "inicio",
+      "label": "00 · Inicio y cobertura",
+      "path": "packs/inicio",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "NONE",
+        "GAMEMASTER": "OWNER"
+      }
+    },
+    {
+      "name": "reglas",
+      "label": "01 · Libro de reglas",
+      "path": "packs/reglas",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "NONE",
+        "GAMEMASTER": "OWNER"
+      }
+    },
+    {
+      "name": "manual",
+      "label": "02 · Manual del edgerunner",
+      "path": "packs/manual",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "NONE",
+        "GAMEMASTER": "OWNER"
+      }
+    },
+    {
+      "name": "karaoke",
+      "label": "03 · Karaoke Night · DJ",
+      "path": "packs/karaoke",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "NONE",
+        "GAMEMASTER": "OWNER"
+      }
+    },
+    {
+      "name": "jacket",
+      "label": "04 · The Jacket · DJ",
+      "path": "packs/jacket",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "NONE",
+        "GAMEMASTER": "OWNER"
+      }
+    },
+    {
+      "name": "escenas",
+      "label": "05 · Escenas y mapas",
+      "path": "packs/escenas",
+      "type": "Scene",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "NONE",
+        "GAMEMASTER": "OWNER"
+      }
+    },
+    {
+      "name": "objetos",
+      "label": "06 · Arsenal y hackeos rápidos",
+      "path": "packs/objetos",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "NONE",
+        "GAMEMASTER": "OWNER"
+      }
+    },
+    {
+      "name": "actores",
+      "label": "07 · Pregenerados y PNJ",
+      "path": "packs/actores",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "NONE",
+        "GAMEMASTER": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Edgerunners — Mission Kit privado",
+      "sorting": "m",
+      "color": "#8f2738",
+      "packs": [
+        "inicio",
+        "reglas",
+        "manual",
+        "karaoke",
+        "jacket",
+        "escenas",
+        "objetos",
+        "actores"
+      ]
+    }
+  ],
+  "styles": [
+    "styles/journals.css",
+    "styles/preparation.css"
+  ],
+  "esmodules": [
+    "scripts/library.js"
+  ]
+}

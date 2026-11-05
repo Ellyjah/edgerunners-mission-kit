@@ -1,0 +1,30 @@
+{
+  "edition": "P03F-claude",
+  "privacyModel": "Native Foundry permissions, as explicitly selected by owner",
+  "additionalEncryption": false,
+  "serverAuthorizationExtension": false,
+  "CA01_CA02": "Known technical-reading limitations accepted for this model; not fixed",
+  "independentAuditAcceptance": "No external audit (Codex unavailable); Claude internal audit P03F by director's order",
+  "productionDeployed": false,
+  "sharedMarkdownWritten": true,
+  "engineGateEvidence": "P03E audit by Claude plus P03F internal audit on Foundry 12.343 / RED v0.92.4 / engine 0.5.1",
+  "releaseValidation": "P03F compiled twice, persisted, imported and tested on 12.343 / v0.92.4 / engine 0.5.1; real test in production V12 test world",
+  "deployableWithSelectedPrivacyModel": true,
+  "requiredEngine": "edgerunners-2070 >= 0.5.1 (no maximum, director's decision)",
+  "productionEngineAtLastCheck": "0.5.1",
+  "mechanicalDataChanged": true,
+  "requiredSystem": "cyberpunk-red-core >= v0.92.4 (no maximum, director's decision)",
+  "privateHeaderFallbackRemoved": true,
+  "contentDevelopmentComplete": true,
+  "version": "1.1.0",
+  "auditFindingsFixed": [
+    "CA-20",
+    "CA-21",
+    "CA-22",
+    "CA-23",
+    "CA-24",
+    "CA-25",
+    "I-3"
+  ],
+  "preparationWindow": true
+}

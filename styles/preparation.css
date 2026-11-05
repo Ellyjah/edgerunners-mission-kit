@@ -1,0 +1,36 @@
+/* Ventana «Preparar Mission Kit»: paleta del Kit (carmesí #8f2738, gris #333, blanco). */
+.mission-kit-prep {
+  --mk-accent: #8f2738;
+  --mk-accent-soft: rgba(143, 39, 56, 0.12);
+  --mk-dark: #333333;
+  --mk-light: #ffffff;
+  --mk-line: #777777;
+  --mk-muted: #888888;
+}
+.mission-kit-prep .window-header { background: var(--mk-dark); color: var(--mk-light); border-bottom: 3px solid var(--mk-accent); }
+.mission-kit-prep .window-content { background: var(--mk-light); color: var(--mk-dark); padding: 0; }
+.mission-kit-prep .mk-prep { display: flex; flex-direction: column; gap: 0.6rem; padding: 0 0.9rem 0.9rem; }
+.mission-kit-prep .mk-head { margin: 0 -0.9rem; padding: 0.7rem 0.9rem; background: var(--mk-dark); color: var(--mk-light); border-left: 6px solid var(--mk-accent); }
+.mission-kit-prep .mk-head h2 { margin: 0 0 0.3rem; border: 0; color: var(--mk-light); font-size: 1.25rem; }
+.mission-kit-prep .mk-head p { margin: 0; font-size: 0.9rem; line-height: 1.35; }
+.mission-kit-prep fieldset { border: 1px solid var(--mk-line); border-radius: 3px; padding: 0.5rem 0.6rem; margin: 0; }
+.mission-kit-prep legend { color: var(--mk-accent); font-weight: bold; padding: 0 0.3rem; }
+.mission-kit-prep .mk-part { display: flex; align-items: flex-start; gap: 0.5rem; padding: 0.35rem 0.4rem; border-left: 3px solid transparent; cursor: pointer; }
+.mission-kit-prep .mk-part:hover { background: var(--mk-accent-soft); border-left-color: var(--mk-accent); }
+.mission-kit-prep .mk-part input { flex: 0 0 auto; margin-top: 0.2rem; accent-color: var(--mk-accent); }
+.mission-kit-prep .mk-text { display: flex; flex-direction: column; }
+.mission-kit-prep .mk-name { font-weight: bold; color: var(--mk-dark); }
+.mission-kit-prep .mk-hint { font-size: 0.85rem; color: #555555; line-height: 1.3; }
+.mission-kit-prep .mk-spoiler .mk-name::after { content: " · spoilers"; color: var(--mk-accent); font-weight: normal; font-size: 0.8rem; }
+.mission-kit-prep .mk-done { font-weight: normal; font-size: 0.8rem; color: var(--mk-light); background: var(--mk-accent); padding: 0 0.35rem; border-radius: 2px; margin-left: 0.3rem; }
+.mission-kit-prep .mk-quick { display: flex; gap: 0.4rem; margin-top: 0.4rem; }
+.mission-kit-prep .mk-quick button { flex: 1; }
+.mission-kit-prep select { width: 100%; }
+.mission-kit-prep .mk-note { margin: 0; font-size: 0.85rem; color: #555555; border-left: 3px solid var(--mk-accent); padding-left: 0.5rem; }
+.mission-kit-prep .mk-again { display: flex; gap: 0.4rem; align-items: center; font-size: 0.85rem; }
+.mission-kit-prep .mk-again input { accent-color: var(--mk-accent); }
+.mission-kit-prep .mk-buttons { display: flex; gap: 0.5rem; }
+.mission-kit-prep .mk-buttons button { flex: 1; border: 1px solid var(--mk-dark); }
+.mission-kit-prep .mk-buttons button[type="submit"] { background: var(--mk-accent); color: var(--mk-light); border-color: var(--mk-accent); }
+.mission-kit-prep .mk-buttons button[type="submit"]:hover { background: #6f1d2b; box-shadow: none; }
+.mission-kit-prep .mk-buttons button[type="submit"]:disabled { opacity: 0.7; }

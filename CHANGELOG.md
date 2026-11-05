@@ -1,0 +1,29 @@
+# Cambios
+
+## 1.1.0 — 2026-11-05 (P03F)
+
+Corrige los hallazgos de la auditoría de la 1.0.0 y añade un selector de importación. Lo preparó Claude por orden del director, con Codex no disponible.
+
+### Correcciones
+- **Precios de armas (CA-20):** 10 armas tenían el precio genérico de RED en lugar del coste del libro. Se corrigen en el catálogo y en las fichas: Yukimura 500, Shingen 1.000, Unity 500, Zhuo 1.000, Crusher 1.000, Lexington 1.000, Omaha 500, Burya 1.000, Grad 500 y Nekomata 1.000.
+- **Ataques cuerpo a cuerpo de PNJ (CA-21):** cinco PNJ no podían atacar cuerpo a cuerpo porque les faltaba la habilidad. Ahora atacan con la base del perfil: Gonk de Maelstrom y Stingball 12, Matón de Rocky 11, Gonk edgerunner 13 y Gonk Valentino 10.
+- **AudioVox de Thorn (CA-22):** el +2 a tocar instrumento ahora se aplica (13). La habilidad recupera su nombre canónico y se sigue mostrando como «Tocar instrumento (guitarra)».
+- **Icono de los hackeos rápidos (CA-23):** se sustituye un icono que no existía por uno de Foundry.
+- **`INSTALL.txt` (CA-24):** actualizado.
+- **Restos editoriales (CA-25):** se retiran las casillas impresas de las transcripciones de cuatro perfiles de The Jacket. El esquema de Karaoke Night muestra ahora las fases y los números de página.
+- **Preparación de armas (I-3):** la preparación de recámaras ya no se ejecuta dos veces durante la importación.
+
+### Novedades
+- **Ventana «Preparar Mission Kit»**, con la paleta del Kit y selección múltiple de manual de reglas, manual del edgerunner, pregenerados, arsenal, Karaoke Night y The Jacket.
+  - Se abre al DJ al activar el módulo.
+  - También se abre desde la configuración del módulo y desde el botón de ajustes.
+  - Indica qué partes están ya en el mundo.
+- **Aviso en la ficha de cada pregenerado** con las diferencias respecto al folio impreso (EMP derivada y roles de RED completo).
+- **Compatibilidad:** admite cualquier versión posterior del motor (≥ 0.5.1) y de RED (≥ v0.92.4). Foundry queda limitado a la 12, igual que el motor.
+
+### Compatibilidad de la API
+`importBundle({adventure, includeLibrary, humanity})`, la forma de la 1.0, sigue funcionando. Se añade `importBundle({parts:[…], humanity})`.
+
+## 1.0.0 — 2026-11-05 (P03E)
+
+Primera versión completa, preparada por Codex: 38 journals / 363 páginas, 22 actores, 47 objetos y 29 escenas.
