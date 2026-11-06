@@ -11,7 +11,7 @@ Reorganización completa según la revisión del director (REV-ESTRUCTURA-202611
 - **Sin texto del proceso (MK-06):** ni «Fuente: PDF», ni avisos repetidos, ni notas de trabajo. Las referencias «página N» del Libro de reglas y de The Jacket son ahora enlaces al apartado.
 - **PNJ (MK-07):** las páginas de PNJ enlazan a su actor y conservan solo rol, ciberequipo y rasgos; los valores están en la ficha. Las notas de los PNJ se limpian igual.
 - **Orden de capítulos correlativo (MK-08).**
-- **Escenas (MK-10):** nombres revisados, orden de juego y una carpeta por aventura (más «Escenas comunes») al importar y dentro del compendio.
+- **Escenas (MK-10):** nombres revisados, orden de juego y una carpeta por aventura (más «Escenas comunes») al importar y dentro del compendio. Las ilustraciones conservan en la pestaña de escenas la numeración de su archivo («1.5 · Recepción de Honest Stan’s»), como guía para el DJ; la barra superior muestra el nombre sin número.
 - **Carpetas en los compendios (MK-11):** actores por aventura y objetos por tipo.
 - **Notas de los PJ (MK-12):** solo las diferencias propias de cada personaje.
 
