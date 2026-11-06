@@ -1,7 +1,7 @@
 {
   "id": "edgerunners-mission-kit",
   "title": "Edgerunners — Mission Kit",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Mission Kit: dos manuales, Karaoke Night y The Jacket, arsenal nativo, pregenerados, PNJ y escenas. Selector de importación al activar. Biblioteca con permisos nativos de Foundry.",
   "authors": [
     {
@@ -38,7 +38,7 @@
   "packs": [
     {
       "name": "inicio",
-      "label": "00 · Inicio y cobertura",
+      "label": "00 · Guía del DJ",
       "path": "packs/inicio",
       "type": "JournalEntry",
       "ownership": {

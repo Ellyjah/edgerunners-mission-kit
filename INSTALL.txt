@@ -1,4 +1,4 @@
-EDGERUNNERS — MISSION KIT 1.2.0
+EDGERUNNERS — MISSION KIT 1.3.0
 Contenido para uso de esta mesa: no publicar ni compartir fuera de la mesa.
 
 Requisitos
@@ -18,3 +18,7 @@ Notas
 - The Jacket contiene spoilers del anime; se recomienda después de Karaoke Night.
 - Modelo de permisos nativos de Foundry, como en los módulos premium: un jugador con conocimientos técnicos podría leer el contenido de los compendios (CA-01/CA-02, límite aceptado por el director).
 - Mapas sin muros ni encuentros colocados; escalas estimadas.
+
+Actualizar desde una versión anterior
+- Esta versión reorganiza los journals (por apartados, sin facsímiles) y las escenas (una carpeta por aventura).
+- Repetir la importación conserva los documentos ya importados. Para usar la nueva organización en un mundo que ya importó el Kit, borra antes los journals y escenas importados del Kit (no los actores si ya tienen cambios de partida) y vuelve a importar.

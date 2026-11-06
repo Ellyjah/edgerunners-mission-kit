@@ -13,7 +13,9 @@ const PARTS=[
  {id:'jacket',label:'The Jacket',hint:'Aventura para el DJ, sus PNJ y sus escenas. Contiene spoilers del anime: se recomienda después de Karaoke Night.',spoiler:true}
 ];
 const DEFAULT_PARTS=['reglas','manual','pregens','arsenal','karaoke'];
-const ADVENTURE_ENTRY={karaoke:'karaoke:adventure',jacket:'jacket:index'};
+const ADVENTURE_ENTRY={karaoke:'karaoke:adventure',jacket:'jacket:reference:setup'};
+// One world folder per adventure for scenes (MK-10); manual order inside each folder.
+const SCENE_SECTION={karaoke:['Karaoke Night · Escenas',1],jacket:['The Jacket · Escenas',2],generic:['Escenas comunes',3]};
 
 function sceneGroup(provenance){
  const src=(provenance?.source||'').toLowerCase();
@@ -47,11 +49,11 @@ async function resolveCreated(collection,data,options={}){
  throw Error('Foundry no confirmó la creación de '+data.name);
 }
 
-async function folder(type,section,parent=null){
+async function folder(type,section,parent=null,sort=0){
  const key='folder:'+type+':'+section;
  const current=game.folders.find(f=>f.type===type&&owned(f)&&f.flags['mission-kit-source'].key===key);
  if(current)return current;
- return Folder.create({name:section,type,folder:parent?.id??null,color:'#8f2738',sorting:'m',flags:{'mission-kit-source':{module:ID,key}}});
+ return Folder.create({name:section,type,folder:parent?.id??null,color:'#8f2738',sorting:'m',sort,flags:{'mission-kit-source':{module:ID,key}}});
 }
 
 export async function prepareCharacter(actor,policy){
@@ -97,8 +99,12 @@ export async function importBundle(options={}){
     const previous=collection.find(d=>owned(d)&&d.flags['mission-kit-source'].key===key);
     if(previous){report.preserved[type]=(report.preserved[type]||0)+1;if(type==='JournalEntry')entries.set(key,previous);continue;}
     const group=type==='Actor'?actorGroup(key):null;
-    const section=type==='Actor'?({pregens:'01 · Pregenerados',karaoke:'02 · Karaoke Night · PNJ',jacket:'03 · The Jacket · PNJ'}[group]):pack.metadata.label;
-    const targetFolder=await folder(type,section,root),data=original.toObject();delete data._id;delete data._stats;
+    let targetFolder;
+    if(type==='Actor')targetFolder=await folder(type,{pregens:'01 · Pregenerados',karaoke:'02 · Karaoke Night · PNJ',jacket:'03 · The Jacket · PNJ'}[group],root);
+    else if(type==='Scene'){const[s,o]=SCENE_SECTION[sceneGroup(provenance)];targetFolder=await folder(type,s,root,o);}
+    else if(type==='Item'){const sub=original.folder;const base=await folder(type,pack.metadata.label,root);targetFolder=sub?await folder(type,sub.name,base,sub.sort??0):base;}
+    else targetFolder=await folder(type,pack.metadata.label,root);
+    const data=original.toObject();delete data._id;delete data._stats;
     data.folder=targetFolder.id;data.ownership={default:0};data.flags['mission-kit-source'].module=ID;data.flags['mission-kit-source'].importedFrom=original.uuid;
     if(type==='Scene'){data.active=false;data.navigation=false;data.ownership={default:0};}
     const result=await resolveCreated(collection,data);report.created[type]=(report.created[type]||0)+1;
@@ -108,8 +114,7 @@ export async function importBundle(options={}){
   }
   // Link imported scenes to their adventure journal; shared scenes go to the first selected adventure.
   const entryFor=a=>entries.get(ADVENTURE_ENTRY[a])??game.journal.find(j=>owned(j)&&j.flags['mission-kit-source'].key===ADVENTURE_ENTRY[a]);
-  const label=game.packs.get(ID+'.escenas').metadata.label;
-  for(const scene of game.scenes.filter(s=>owned(s)&&s.folder?.name===label&&!s.journal)){
+  for(const scene of game.scenes.filter(s=>owned(s)&&s.flags['mission-kit-source'].importedFrom?.startsWith('Compendium.'+ID+'.escenas.')&&!s.journal)){
    const g=sceneGroup(scene.flags['mission-kit-source']);const a=g==='generic'?adventures[0]:g;
    const entry=a&&sel.has(a)?entryFor(a):null;if(entry)await scene.update({journal:entry.id});
   }

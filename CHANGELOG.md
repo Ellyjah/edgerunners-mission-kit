@@ -1,5 +1,21 @@
 # Cambios
 
+## 1.3.0 — 2026-11-06 (P03H, revisión de estructura)
+
+Reorganización completa según la revisión del director (REV-ESTRUCTURA-20261106).
+
+- **Journals por apartados, no por página del PDF (MK-01):** The Jacket, el Manual, «Cómo jugar» y las tarjetas se reconstruyen por apartados del libro. Los apartados cortos de un mismo bloque se agrupan; ninguna frase queda partida entre páginas. De 363 páginas se pasa a 157.
+- **Títulos limpios y sin números delante (MK-02):** Foundry ya numera las páginas.
+- **Sin facsímiles ni cotejos (MK-03):** se retiran las 169 imágenes de páginas del PDF y sus journals.
+- **Sin folios de pregenerados (MK-04)**, sin índices duplicados ni «cobertura» (MK-05): el compendio de inicio queda en una «Guía del DJ».
+- **Sin texto del proceso (MK-06):** ni «Fuente: PDF», ni avisos repetidos, ni notas de trabajo. Las referencias «página N» del Libro de reglas y de The Jacket son ahora enlaces al apartado.
+- **PNJ (MK-07):** las páginas de PNJ enlazan a su actor y conservan solo rol, ciberequipo y rasgos; los valores están en la ficha. Las notas de los PNJ se limpian igual.
+- **Orden de capítulos correlativo (MK-08).**
+- **Escenas (MK-10):** nombres revisados, orden de juego y una carpeta por aventura (más «Escenas comunes») al importar y dentro del compendio.
+- **Carpetas en los compendios (MK-11):** actores por aventura y objetos por tipo.
+- **Notas de los PJ (MK-12):** solo las diferencias propias de cada personaje.
+
+
 ## 1.2.0 — 2026-11-06
 
 - Nombre e ID del paquete: Edgerunners — Mission Kit (`edgerunners-mission-kit`).
