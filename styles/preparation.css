@@ -21,7 +21,7 @@
 .mission-kit-prep .mk-text { display: flex; flex-direction: column; }
 .mission-kit-prep .mk-name { font-weight: bold; color: var(--mk-dark); }
 .mission-kit-prep .mk-hint { font-size: 0.85rem; color: #555555; line-height: 1.3; }
-.mission-kit-prep .mk-spoiler .mk-name::after { content: " · spoilers"; color: var(--mk-accent); font-weight: normal; font-size: 0.8rem; }
+.mission-kit-prep .mk-spoiler .mk-name::after { content: " · spoilers del anime"; color: var(--mk-accent); font-weight: normal; font-size: 0.8rem; }
 .mission-kit-prep .mk-done { font-weight: normal; font-size: 0.8rem; color: var(--mk-light); background: var(--mk-accent); padding: 0 0.35rem; border-radius: 2px; margin-left: 0.3rem; }
 .mission-kit-prep .mk-quick { display: flex; gap: 0.4rem; margin-top: 0.4rem; }
 .mission-kit-prep .mk-quick button { flex: 1; }
