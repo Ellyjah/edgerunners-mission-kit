@@ -1,7 +1,7 @@
 <form class="mk-prep" autocomplete="off">
   <header class="mk-head">
     <h2>Mission Kit · Preparación</h2>
-    <p>Selecciona las partes que quieres importar al mundo. Puedes marcar varias a la vez. Si repites la importación, se conservan los documentos que ya existen y tus cambios.</p>
+    <p>Selecciona las partes que quieres importar al mundo. Puedes marcar varias a la vez. Cada selección indica cuántos documentos están en el mundo y cuántos faltan. Solo se añade lo que falta y se conservan tus cambios. Los recuentos incluyen sus recursos comunes.</p>
   </header>
   <fieldset class="mk-parts">
     <legend>Partes del Kit</legend>
@@ -9,7 +9,9 @@
     <label class="mk-part{{#if spoiler}} mk-spoiler{{/if}}">
       <input type="checkbox" name="parts.{{id}}" {{#if checked}}checked{{/if}}>
       <span class="mk-text">
-        <span class="mk-name">{{label}}{{#if imported}} <em class="mk-done">ya en el mundo</em>{{/if}}</span>
+        <span class="mk-name">{{label}}</span>
+        <span class="mk-status{{#if partial}} mk-partial{{/if}}" data-part-status="{{id}}">{{statusLabel}}</span>
+        {{#if extraCopies}}<span class="mk-status">{{extraCopies}} copias adicionales existentes; se conservarán.</span>{{/if}}
         <span class="mk-hint">{{hint}}</span>
       </span>
     </label>
@@ -26,7 +28,7 @@
       <option value="therapy">Máximo recuperable · terapia previa</option>
     </select>
   </fieldset>
-  <p class="mk-note">Después asigna cada PJ a su jugador y concreta con el grupo lengua materna, vida pasada y elecciones de rol. Todo se importa con permisos solo para el DJ.</p>
+  <p class="mk-note">Después asigna cada PJ a su jugador y concreta con el grupo lengua materna, vida pasada y elecciones de rol. Los dos journals de «Resúmenes y ayudas» se comparten en lectura con los jugadores; el resto se importa solo para el DJ.</p>
   <label class="mk-again"><input type="checkbox" name="hideOnStart"> No volver a mostrar al iniciar (se puede abrir desde la configuración del módulo)</label>
   <footer class="mk-buttons">
     <button type="submit"><i class="fas fa-file-import"></i> Importar selección</button>

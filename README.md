@@ -1,29 +1,25 @@
-# Edgerunners — Mission Kit
+# Edgerunners — Mission Kit 1.4.0
 
-> **Contenido para uso de esta mesa.** No hacerlo público ni compartirlo fuera de la mesa.
-
-Módulo de Foundry VTT con el Mission Kit de Cyberpunk Edgerunners adaptado a Cyberpunk RED completo y al motor `edgerunners-2070`. Incluye:
-- los dos manuales;
-- las aventuras Karaoke Night y The Jacket, con sus PNJ y escenas;
-- los siete pregenerados;
-- el arsenal nativo.
+Contenido para esta mesa. Módulo de Foundry VTT con los dos manuales del Mission Kit, Karaoke Night, The Jacket, siete pregenerados, PNJ, arsenal y escenas, adaptado a Cyberpunk RED completo y al motor Edgerunners 2070.
 
 ## Requisitos
 
-- Foundry VTT 12 (probado en 12.343).
-- Cyberpunk RED – Core v0.92.4 o posterior.
-- Edgerunners 2070 (`edgerunners-2070`) 0.5.1 o posterior, con libWrapper.
+- Foundry VTT 12; probado en12.343.
+- Cyberpunk RED – Core v0.92.4 o posterior compatible.
+- Edgerunners 2070 (`edgerunners-2070`)0.5.1 o posterior; probado con0.5.4 y libWrapper.
 
-## Instalación
+## Preparar una partida
 
-1. Descarga el ZIP de la release y descomprímelo en `Data/modules`.
-2. Activa el módulo en el mundo. Al recargar, el DJ verá la ventana **Preparar Mission Kit**.
-3. Marca las partes que quieras importar; puedes elegir varias a la vez.
-   - La ventana también se abre desde *Configuración del módulo → Abrir el selector de importación*.
-   - Repetir la importación no duplica nada y conserva los cambios del DJ.
+1. Instala el módulo y actívalo en tu mundo con sus dependencias.
+2. Abre **Preparar Mission Kit**, desde la ventana inicial o su configuración.
+3. Marca lo que quieras importar. Cada opción indica si está completa, parcial o sin importar y cuántos documentos faltan.
 
-Encontrarás más detalles en `INSTALL.txt`, y los cambios de cada versión en `CHANGELOG.md`.
+Solo se crean los documentos ausentes. Se conservan los cambios de la mesa, incluso al renombrar o mover documentos. Para reconocerlos debe mantenerse su procedencia. La detección considera journals, actores, objetos y escenas como documentos principales; preserva el inventario y las páginas editadas dentro de los existentes.
 
-## Actualización a 1.2.0
+**Resúmenes y ayudas** importa dos journals: el resumen textual de reglas y la guía visual de Night City2076. Pueden importarse solos o junto con otras partes. Aparecen directamente en **Edgerunners · Mission Kit** y los jugadores pueden leerlos. Los demás contenidos se importan solo para el DJ; asigna los PJ a sus jugadores. The Jacket contiene revelaciones del anime.
 
-El paquete pasa a llamarse `edgerunners-mission-kit`. Con Foundry detenido, guarda una copia de seguridad y sustituye la carpeta anterior por la nueva. Conserva la activación del paquete en la configuración del mundo. La migración incluida traslada enlaces, imágenes y ajustes sin recrear documentos ni reiniciar los personajes. Para mundos con el paquete desactivado, el administrador debe ejecutar la migración durante el mantenimiento o activar el paquete con sus dependencias.
+## Actualizar desde1.3.0
+
+Con el mundo cerrado y una copia de seguridad, sustituye la carpeta del módulo y recarga el mundo. Conserva los documentos importados: seleccionar de nuevo una parte añade solo lo que falta y no sobrescribe tus cambios. Para añadir las dos ayudas basta marcar **Resúmenes y ayudas**. No necesitas borrar ni reimportar aventuras, fichas u objetos.
+
+Los mapas no incluyen encuentros o muros preparados; las escalas tácticas son estimadas. Se mantiene el modelo de permisos nativos de Foundry elegido para la mesa. Consulta `INSTALL.txt` y `CHANGELOG.md`.

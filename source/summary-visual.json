@@ -1,0 +1,45 @@
+{
+  "_id": "7fc61035c07126c1",
+  "name": "Guía rápida de Night City 2076 · Resumen visual",
+  "folder": null,
+  "sort": 100000,
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "mission-kit-source": {
+      "module": "edgerunners-mission-kit",
+      "key": "kit:summary:visual",
+      "edition": "P03J-ayudas",
+      "source": "documentos/Edgerunners/Aventuras/imagenes/ayudas/Guía rápida de Night City 2076.png",
+      "sourceSha256": "28f09d0c9ba9ce606e1593c8abc1bcc620fd81a82433eaafca392a68f4159ab9"
+    }
+  },
+  "pages": [
+    {
+      "_id": "16fe0c588dfa1c49",
+      "name": "Guía rápida de Night City 2076",
+      "type": "image",
+      "sort": 100000,
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "ownership": {
+        "default": -1
+      },
+      "src": "modules/edgerunners-mission-kit/assets/aids/night-city-2076.png",
+      "image": {
+        "caption": "Guía rápida de Night City 2076"
+      },
+      "flags": {
+        "mission-kit-source": {
+          "module": "edgerunners-mission-kit",
+          "key": "kit:summary:visual:page",
+          "edition": "P03J-ayudas",
+          "sourceSha256": "28f09d0c9ba9ce606e1593c8abc1bcc620fd81a82433eaafca392a68f4159ab9"
+        }
+      }
+    }
+  ]
+}

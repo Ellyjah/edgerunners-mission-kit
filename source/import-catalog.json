@@ -1,0 +1,1148 @@
+{
+  "schemaVersion": 1,
+  "module": "edgerunners-mission-kit",
+  "version": "1.4.0",
+  "parts": [
+    "resumen",
+    "reglas",
+    "manual",
+    "pregens",
+    "arsenal",
+    "karaoke",
+    "jacket"
+  ],
+  "documents": [
+    {
+      "key": "kit:home",
+      "uuid": "Compendium.edgerunners-mission-kit.inicio.JournalEntry.90c92546506f53dc",
+      "documentName": "JournalEntry",
+      "pack": "inicio",
+      "parts": [
+        "reglas",
+        "manual",
+        "pregens",
+        "arsenal",
+        "karaoke",
+        "jacket"
+      ]
+    },
+    {
+      "key": "rules:reference:play",
+      "uuid": "Compendium.edgerunners-mission-kit.reglas.JournalEntry.943a976aea0e66b4",
+      "documentName": "JournalEntry",
+      "pack": "reglas",
+      "parts": [
+        "reglas"
+      ]
+    },
+    {
+      "key": "rules:lifepath",
+      "uuid": "Compendium.edgerunners-mission-kit.reglas.JournalEntry.1df9fc541b2b7fa1",
+      "documentName": "JournalEntry",
+      "pack": "reglas",
+      "parts": [
+        "reglas"
+      ]
+    },
+    {
+      "key": "rules:conversion",
+      "uuid": "Compendium.edgerunners-mission-kit.reglas.JournalEntry.0fd794a3a9a5e18c",
+      "documentName": "JournalEntry",
+      "pack": "reglas",
+      "parts": [
+        "reglas"
+      ]
+    },
+    {
+      "key": "rules:arsenal",
+      "uuid": "Compendium.edgerunners-mission-kit.reglas.JournalEntry.1bb34c20b086e448",
+      "documentName": "JournalEntry",
+      "pack": "reglas",
+      "parts": [
+        "reglas"
+      ]
+    },
+    {
+      "key": "rules:reference:cards",
+      "uuid": "Compendium.edgerunners-mission-kit.reglas.JournalEntry.db113dbec42eaedf",
+      "documentName": "JournalEntry",
+      "pack": "reglas",
+      "parts": [
+        "reglas"
+      ]
+    },
+    {
+      "key": "handbook:reference:view",
+      "uuid": "Compendium.edgerunners-mission-kit.manual.JournalEntry.f7380aa37fee8893",
+      "documentName": "JournalEntry",
+      "pack": "manual",
+      "parts": [
+        "manual"
+      ]
+    },
+    {
+      "key": "handbook:reference:history",
+      "uuid": "Compendium.edgerunners-mission-kit.manual.JournalEntry.e0188dff2a42e69b",
+      "documentName": "JournalEntry",
+      "pack": "manual",
+      "parts": [
+        "manual"
+      ]
+    },
+    {
+      "key": "handbook:reference:technology",
+      "uuid": "Compendium.edgerunners-mission-kit.manual.JournalEntry.f6eabda230eb9faa",
+      "documentName": "JournalEntry",
+      "pack": "manual",
+      "parts": [
+        "manual"
+      ]
+    },
+    {
+      "key": "handbook:reference:city",
+      "uuid": "Compendium.edgerunners-mission-kit.manual.JournalEntry.e7f012a35d10ad1b",
+      "documentName": "JournalEntry",
+      "pack": "manual",
+      "parts": [
+        "manual"
+      ]
+    },
+    {
+      "key": "handbook:reference:life",
+      "uuid": "Compendium.edgerunners-mission-kit.manual.JournalEntry.77fa77a11cd3c811",
+      "documentName": "JournalEntry",
+      "pack": "manual",
+      "parts": [
+        "manual"
+      ]
+    },
+    {
+      "key": "handbook:reference:last",
+      "uuid": "Compendium.edgerunners-mission-kit.manual.JournalEntry.06230c7ee54c49ed",
+      "documentName": "JournalEntry",
+      "pack": "manual",
+      "parts": [
+        "manual"
+      ]
+    },
+    {
+      "key": "handbook:reference:crew",
+      "uuid": "Compendium.edgerunners-mission-kit.manual.JournalEntry.e690315ea4390a62",
+      "documentName": "JournalEntry",
+      "pack": "manual",
+      "parts": [
+        "manual"
+      ]
+    },
+    {
+      "key": "handbook:reference:back",
+      "uuid": "Compendium.edgerunners-mission-kit.manual.JournalEntry.6f3cbc41cba59782",
+      "documentName": "JournalEntry",
+      "pack": "manual",
+      "parts": [
+        "manual"
+      ]
+    },
+    {
+      "key": "karaoke:adventure",
+      "uuid": "Compendium.edgerunners-mission-kit.karaoke.JournalEntry.2eb091f5807abcb1",
+      "documentName": "JournalEntry",
+      "pack": "karaoke",
+      "parts": [
+        "karaoke"
+      ]
+    },
+    {
+      "key": "jacket:reference:running",
+      "uuid": "Compendium.edgerunners-mission-kit.jacket.JournalEntry.d31424e642df9156",
+      "documentName": "JournalEntry",
+      "pack": "jacket",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "jacket:reference:setup",
+      "uuid": "Compendium.edgerunners-mission-kit.jacket.JournalEntry.30359ab4e84b600e",
+      "documentName": "JournalEntry",
+      "pack": "jacket",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "jacket:reference:opening",
+      "uuid": "Compendium.edgerunners-mission-kit.jacket.JournalEntry.421568014b2ec55d",
+      "documentName": "JournalEntry",
+      "pack": "jacket",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "jacket:reference:investigation",
+      "uuid": "Compendium.edgerunners-mission-kit.jacket.JournalEntry.bdcecb9a807d2848",
+      "documentName": "JournalEntry",
+      "pack": "jacket",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "jacket:reference:signals",
+      "uuid": "Compendium.edgerunners-mission-kit.jacket.JournalEntry.07bdd04ef07075a5",
+      "documentName": "JournalEntry",
+      "pack": "jacket",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "jacket:reference:nomads",
+      "uuid": "Compendium.edgerunners-mission-kit.jacket.JournalEntry.ee2fbc02412ec2cb",
+      "documentName": "JournalEntry",
+      "pack": "jacket",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "jacket:reference:climax",
+      "uuid": "Compendium.edgerunners-mission-kit.jacket.JournalEntry.8a9889ebc59c9281",
+      "documentName": "JournalEntry",
+      "pack": "jacket",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "jacket:reference:resolution",
+      "uuid": "Compendium.edgerunners-mission-kit.jacket.JournalEntry.5cb83b6a5edbc7c5",
+      "documentName": "JournalEntry",
+      "pack": "jacket",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "jacket:reference:npc",
+      "uuid": "Compendium.edgerunners-mission-kit.jacket.JournalEntry.050fbb1e47a2b8de",
+      "documentName": "JournalEntry",
+      "pack": "jacket",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "jacket:reference:flow",
+      "uuid": "Compendium.edgerunners-mission-kit.jacket.JournalEntry.d73dc0505a72fb37",
+      "documentName": "JournalEntry",
+      "pack": "jacket",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "kit:summary:rules",
+      "uuid": "Compendium.edgerunners-mission-kit.resumen.JournalEntry.29c7e7a3038ce37a",
+      "documentName": "JournalEntry",
+      "pack": "resumen",
+      "parts": [
+        "resumen"
+      ]
+    },
+    {
+      "key": "kit:summary:visual",
+      "uuid": "Compendium.edgerunners-mission-kit.resumen.JournalEntry.7fc61035c07126c1",
+      "documentName": "JournalEntry",
+      "pack": "resumen",
+      "parts": [
+        "resumen"
+      ]
+    },
+    {
+      "key": "pc:hardpoint",
+      "uuid": "Compendium.edgerunners-mission-kit.actores.Actor.802051b3979f2cfb",
+      "documentName": "Actor",
+      "pack": "actores",
+      "parts": [
+        "pregens"
+      ]
+    },
+    {
+      "key": "pc:wrench",
+      "uuid": "Compendium.edgerunners-mission-kit.actores.Actor.70ca4c8097b01a56",
+      "documentName": "Actor",
+      "pack": "actores",
+      "parts": [
+        "pregens"
+      ]
+    },
+    {
+      "key": "pc:connect",
+      "uuid": "Compendium.edgerunners-mission-kit.actores.Actor.ba02e19d934ddaf7",
+      "documentName": "Actor",
+      "pack": "actores",
+      "parts": [
+        "pregens"
+      ]
+    },
+    {
+      "key": "pc:bluescreen",
+      "uuid": "Compendium.edgerunners-mission-kit.actores.Actor.abf98bb8a0698e99",
+      "documentName": "Actor",
+      "pack": "actores",
+      "parts": [
+        "pregens"
+      ]
+    },
+    {
+      "key": "pc:insurance",
+      "uuid": "Compendium.edgerunners-mission-kit.actores.Actor.95ffaa4c5b5af83b",
+      "documentName": "Actor",
+      "pack": "actores",
+      "parts": [
+        "pregens"
+      ]
+    },
+    {
+      "key": "pc:thorn",
+      "uuid": "Compendium.edgerunners-mission-kit.actores.Actor.f7b9e64fd254f224",
+      "documentName": "Actor",
+      "pack": "actores",
+      "parts": [
+        "pregens"
+      ]
+    },
+    {
+      "key": "pc:maven",
+      "uuid": "Compendium.edgerunners-mission-kit.actores.Actor.ee099d6e666798cb",
+      "documentName": "Actor",
+      "pack": "actores",
+      "parts": [
+        "pregens"
+      ]
+    },
+    {
+      "key": "jacket:falco",
+      "uuid": "Compendium.edgerunners-mission-kit.actores.Actor.629aff26bc2ee9e8",
+      "documentName": "Actor",
+      "pack": "actores",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "jacket:dalton",
+      "uuid": "Compendium.edgerunners-mission-kit.actores.Actor.fb633a886d0e4cc9",
+      "documentName": "Actor",
+      "pack": "actores",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "jacket:reo",
+      "uuid": "Compendium.edgerunners-mission-kit.actores.Actor.05661ca40c05bf53",
+      "documentName": "Actor",
+      "pack": "actores",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "jacket:ncpd",
+      "uuid": "Compendium.edgerunners-mission-kit.actores.Actor.f6228f90c6e4301b",
+      "documentName": "Actor",
+      "pack": "actores",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "jacket:edgerunner",
+      "uuid": "Compendium.edgerunners-mission-kit.actores.Actor.18bf419d2d6b929f",
+      "documentName": "Actor",
+      "pack": "actores",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "jacket:netrunner",
+      "uuid": "Compendium.edgerunners-mission-kit.actores.Actor.62f9104756367fad",
+      "documentName": "Actor",
+      "pack": "actores",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "jacket:arasaka",
+      "uuid": "Compendium.edgerunners-mission-kit.actores.Actor.bfed7604f9be65a4",
+      "documentName": "Actor",
+      "pack": "actores",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "jacket:valentino",
+      "uuid": "Compendium.edgerunners-mission-kit.actores.Actor.3fbeb987ad9be6cc",
+      "documentName": "Actor",
+      "pack": "actores",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "jacket:smasher",
+      "uuid": "Compendium.edgerunners-mission-kit.actores.Actor.ad6b5e9a012d92c8",
+      "documentName": "Actor",
+      "pack": "actores",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "jacket:maria",
+      "uuid": "Compendium.edgerunners-mission-kit.actores.Actor.f03ea78a2b34bab5",
+      "documentName": "Actor",
+      "pack": "actores",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "karaoke:nitro",
+      "uuid": "Compendium.edgerunners-mission-kit.actores.Actor.0910557a6a5ab8c0",
+      "documentName": "Actor",
+      "pack": "actores",
+      "parts": [
+        "karaoke"
+      ]
+    },
+    {
+      "key": "karaoke:gonk-maelstrom",
+      "uuid": "Compendium.edgerunners-mission-kit.actores.Actor.47acaa1cdaafb1eb",
+      "documentName": "Actor",
+      "pack": "actores",
+      "parts": [
+        "karaoke"
+      ]
+    },
+    {
+      "key": "karaoke:stingball",
+      "uuid": "Compendium.edgerunners-mission-kit.actores.Actor.939903440804b539",
+      "documentName": "Actor",
+      "pack": "actores",
+      "parts": [
+        "karaoke"
+      ]
+    },
+    {
+      "key": "karaoke:rocky",
+      "uuid": "Compendium.edgerunners-mission-kit.actores.Actor.4c0e184c06542af4",
+      "documentName": "Actor",
+      "pack": "actores",
+      "parts": [
+        "karaoke"
+      ]
+    },
+    {
+      "key": "karaoke:rocky-goon",
+      "uuid": "Compendium.edgerunners-mission-kit.actores.Actor.e2f936dde588444b",
+      "documentName": "Actor",
+      "pack": "actores",
+      "parts": [
+        "karaoke"
+      ]
+    },
+    {
+      "key": "arsenal:power",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.8d01877c984fb7e5",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:smart",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.241555cb68bb47d8",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:tech",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.0595bdfaf152c986",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:smart-ammunition:arrow",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.09e1b69fbf842a5d",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:smart-ammunition:heavyPistol",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.b401a971f110ecef",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:smart-ammunition:medPistol",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.ddcd4ccf6a2b223c",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:smart-ammunition:vHeavyPistol",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.091532441ff11073",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:smart-ammunition:rifle",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.98800f8f27716f56",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:smart-ammunition:shotgunSlug",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.e493c72c83907498",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:smart-ammunition:shotgunShell",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.9bd9e0a7563113a3",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:smart-ammunition:grenade",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.0fb97825a0e8249d",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:smart-ammunition:rocket",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.b357fbd3abf1b934",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:yukimura",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.7fdc23f2019a7b62",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:masamune",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.867b6b4ab4b2eef7",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:shingen",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.8730ff37967749e4",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:carnage",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.99385a08df355dc4",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:unity",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.3df9775989dc3c4e",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:zhuo",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.c649eafc1620f384",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:crusher",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.2cae076d3ae6a361",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:lexington",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.32dd30716c0cac1d",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:omaha",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.ca18e2ebe1f53914",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:satara",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.19d61b4c58bc4596",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:burya",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.9d0a3ee12b4cfc88",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:grad",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.aa8e62fd0bd57f57",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:nekomata",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.c5bbb46e9857f54a",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:berserk",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.aa9bd8a79c8378bd",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:david-sandevistan",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.8932a6b9deb5c27b",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:exodisk",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.cff42905ffe4b33c",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:gorilla-arm",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.f245f100b402d8f1",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:mantis-blade",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.02d17123197c32e9",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:monowire",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.3369bb9933aa3b45",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:neuroport",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.684476febdb787ca",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:neuroport-deck-port",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.481dabf43df9de9e",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:projectile-launcher",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.2ca6b0316f1d2ac0",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:self-ice",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.6ae1b562dcd1419c",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "arsenal:immunoblockers",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.e98e62ed66f0f071",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "quickhack:limit-movement",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.afa39dcf6314f63f",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "quickhack:sonic-shock",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.0d6d029da5a31117",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "quickhack:overheat",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.24fcebfc823acc7a",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "quickhack:short-circuit",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.9d255aa43010a2c5",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "quickhack:cyberware-malfunction",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.c874c02f32af893c",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "quickhack:bait",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.ccff2a01bcb63592",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "quickhack:slow",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.eb3cda3c736457f6",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "quickhack:synapse-burn",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.776f63659d0e4cf9",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "quickhack:puppet",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.bfbe0a87f084c3c4",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "quickhack:chip-eject",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.17d11c077d282c74",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "quickhack:system-reset",
+      "uuid": "Compendium.edgerunners-mission-kit.objetos.Item.586b586002dbd0df",
+      "documentName": "Item",
+      "pack": "objetos",
+      "parts": [
+        "arsenal"
+      ]
+    },
+    {
+      "key": "scene:f02d1dc820fcdf11",
+      "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.fdc8cc5ce8eaf3fe",
+      "documentName": "Scene",
+      "pack": "escenas",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "scene:7ab27833a9551fa2",
+      "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.7946140a39045025",
+      "documentName": "Scene",
+      "pack": "escenas",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "scene:58885aa164d976ea",
+      "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.5e0e69d068b38906",
+      "documentName": "Scene",
+      "pack": "escenas",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "scene:e18c31997b175739",
+      "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.a5210d2b27a93435",
+      "documentName": "Scene",
+      "pack": "escenas",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "scene:5096e0ac0a5b050b",
+      "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.a3c647e4e9878d4e",
+      "documentName": "Scene",
+      "pack": "escenas",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "scene:6c87c9a91b7543ac",
+      "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.8c5f4b14683b7f01",
+      "documentName": "Scene",
+      "pack": "escenas",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "scene:ad9cda0f38d777f8",
+      "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.e70336d384ded3f4",
+      "documentName": "Scene",
+      "pack": "escenas",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "scene:cb97778c6538651e",
+      "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.cbaccb57a55338cd",
+      "documentName": "Scene",
+      "pack": "escenas",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "scene:bd6333ccdf83baba",
+      "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.8cd8edca1217f5bd",
+      "documentName": "Scene",
+      "pack": "escenas",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "scene:05f95ccabc9b7e40",
+      "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.e0edc46b89f11088",
+      "documentName": "Scene",
+      "pack": "escenas",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "scene:307a4bfc6b42f9ee",
+      "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.8f75fd879c9326b6",
+      "documentName": "Scene",
+      "pack": "escenas",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "scene:234688c1ba992c44",
+      "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.4743d21066f6f76c",
+      "documentName": "Scene",
+      "pack": "escenas",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "scene:85b7f844d6e4c213",
+      "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.ac9c36a82ecdbcc2",
+      "documentName": "Scene",
+      "pack": "escenas",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "scene:00520d3a0d8a4a39",
+      "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.d77f22894fa7f13b",
+      "documentName": "Scene",
+      "pack": "escenas",
+      "parts": [
+        "karaoke"
+      ]
+    },
+    {
+      "key": "scene:96da7c684e985e10",
+      "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.c63957043b3e8ae5",
+      "documentName": "Scene",
+      "pack": "escenas",
+      "parts": [
+        "karaoke"
+      ]
+    },
+    {
+      "key": "scene:af55936979937fc3",
+      "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.a42a7f5945f80183",
+      "documentName": "Scene",
+      "pack": "escenas",
+      "parts": [
+        "karaoke"
+      ]
+    },
+    {
+      "key": "scene:2257d3eba5aeb2b1",
+      "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.afb8a62dd05ef631",
+      "documentName": "Scene",
+      "pack": "escenas",
+      "parts": [
+        "karaoke"
+      ]
+    },
+    {
+      "key": "scene:a290f21d76e70768",
+      "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.bd6a25554e0b08d9",
+      "documentName": "Scene",
+      "pack": "escenas",
+      "parts": [
+        "karaoke"
+      ]
+    },
+    {
+      "key": "scene:8a9d2f459173a3f9",
+      "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.7fa177628d0d1121",
+      "documentName": "Scene",
+      "pack": "escenas",
+      "parts": [
+        "karaoke",
+        "jacket"
+      ]
+    },
+    {
+      "key": "scene:7be4bfffcee5056e",
+      "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.5ce6d72c08ffd47d",
+      "documentName": "Scene",
+      "pack": "escenas",
+      "parts": [
+        "karaoke",
+        "jacket"
+      ]
+    },
+    {
+      "key": "scene:99552a7bbbc1e031",
+      "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.7a71c30c8180ce52",
+      "documentName": "Scene",
+      "pack": "escenas",
+      "parts": [
+        "karaoke"
+      ]
+    },
+    {
+      "key": "scene:4753347d1d35dff8",
+      "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.8498f7e8fa3617e6",
+      "documentName": "Scene",
+      "pack": "escenas",
+      "parts": [
+        "karaoke"
+      ]
+    },
+    {
+      "key": "scene:260e55e75d0679c3",
+      "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.4241527e3e67dde8",
+      "documentName": "Scene",
+      "pack": "escenas",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "scene:64fdb4e1bcd18ed6",
+      "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.c22ac039c5afa037",
+      "documentName": "Scene",
+      "pack": "escenas",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "scene:14da482bd6052266",
+      "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.06d252c24b0b2859",
+      "documentName": "Scene",
+      "pack": "escenas",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "scene:0daa79fecabdb481",
+      "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.cd6193341743f823",
+      "documentName": "Scene",
+      "pack": "escenas",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "scene:0971c14909f14db3",
+      "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.d7bfd8b43cff3fd7",
+      "documentName": "Scene",
+      "pack": "escenas",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "scene:75618709d2b47a07",
+      "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.d2e76aa92d8f4554",
+      "documentName": "Scene",
+      "pack": "escenas",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "scene:3cff176fce75f886",
+      "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.1fa8babdc75dfaaa",
+      "documentName": "Scene",
+      "pack": "escenas",
+      "parts": [
+        "jacket"
+      ]
+    }
+  ]
+}

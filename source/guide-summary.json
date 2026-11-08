@@ -1,0 +1,37 @@
+{
+  "_id": "90c92546506f53dc",
+  "name": "Guía del DJ",
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "mission-kit-source": {
+      "key": "kit:home",
+      "edition": "P03C-final",
+      "module": "edgerunners-mission-kit"
+    }
+  },
+  "pages": [
+    {
+      "_id": "464f9bab36a9fa67",
+      "name": "Guía del DJ",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "sort": 100000,
+      "text": {
+        "format": 1,
+        "content": "<article class=\"cpr-content-page\"><div class=\"handbook-source-text\"><h2>Guía del DJ</h2><p>Este módulo reúne el Cyberpunk: Edgerunners Mission Kit adaptado a Cyberpunk RED completo y al motor Edgerunners 2070.</p><h3>Qué contiene</h3><ul><li><strong>Libro de reglas:</strong> cómo jugar, tu vida pasada, los años 2070, el arsenal y las tarjetas de referencia.</li><li><strong>Manual del edgerunner:</strong> la vista desde el Límite, historia, tecnología, Night City, vida cotidiana y el grupo de Edgerunners (revelaciones, solo para el DJ).</li><li><strong>Karaoke Night</strong> y <strong>The Jacket:</strong> las dos aventuras, con sus PNJ y escenas.</li><li><strong>Pregenerados y PNJ</strong> como actores listos para jugar, y el <strong>arsenal</strong> como objetos.</li></ul><h3>Preparar la partida</h3><ol><li>Abre «Preparar Mission Kit» (aparece al activar el módulo y desde su configuración) y marca lo que quieras importar.</li><li>Los dos journals de Resúmenes y ayudas (reglas y guía visual) se importan en la carpeta principal y los jugadores pueden leerlos. El resto se importa visible solo para el DJ: asigna después cada pregenerado a su jugador.</li><li>Concreta con cada jugador lengua materna, vida pasada y elecciones de rol.</li></ol><h3>Recomendaciones</h3><ul><li>Dirige Karaoke Night primero: The Jacket contiene spoilers del anime.</li><li>La Humanidad inicial de los pregenerados se elige al importar; las notas de cada ficha explican en qué difiere del folio impreso.</li><li>Los mapas no traen muros ni encuentros colocados, y sus escalas son aproximadas.</li></ul></div></article>"
+      },
+      "flags": {
+        "mission-kit-source": {
+          "representation": "native-text",
+          "edition": "P03H-estructura"
+        }
+      }
+    }
+  ]
+}

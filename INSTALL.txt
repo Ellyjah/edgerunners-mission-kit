@@ -1,24 +1,17 @@
-EDGERUNNERS — MISSION KIT 1.3.0
-Contenido para uso de esta mesa: no publicar ni compartir fuera de la mesa.
+EDGERUNNERS — MISSION KIT 1.4.0
 
-Requisitos
-- Foundry VTT 12 (probado en 12.343).
-- Sistema Cyberpunk RED – Core v0.92.4 o posterior, salvo incompatibilidad técnica.
-- Módulo Edgerunners 2070 (edgerunners-2070) 0.5.1 o posterior, con libWrapper.
+Requisitos: Foundry VTT12 (probado12.343), Cyberpunk RED – Core v0.92.4 y Edgerunners2070 >=0.5.1 con libWrapper. Pruebas del importador con motor0.5.4.
 
-Instalación
-1. Descomprime la carpeta edgerunners-mission-kit dentro de Data/modules.
-2. Activa el módulo en el mundo y recarga. Al iniciar, el DJ verá la ventana «Preparar Mission Kit».
-3. Marca las partes que quieras importar (manuales, pregenerados, arsenal, Karaoke Night, The Jacket); admite varias a la vez.
-   La ventana también se abre desde Configuración del módulo → «Abrir el selector de importación» o con el botón «Preparar Mission Kit» de la pestaña de ajustes.
-4. Repetir la importación no duplica nada y conserva tus cambios.
+Instalación o actualización
+1. Cierra el mundo y guarda una copia de seguridad.
+2. Sustituye Data/modules/edgerunners-mission-kit por la carpeta incluida en el ZIP.
+3. Activa el módulo con sus dependencias y recarga el mundo.
+4. Abre «Preparar Mission Kit» desde el inicio o la configuración del módulo.
 
-Notas
-- Todo se importa con permisos solo para el DJ; asigna cada PJ a su jugador.
-- The Jacket contiene spoilers del anime; se recomienda después de Karaoke Night.
-- Modelo de permisos nativos de Foundry, como en los módulos premium: un jugador con conocimientos técnicos podría leer el contenido de los compendios (CA-01/CA-02, límite aceptado por el director).
-- Mapas sin muros ni encuentros colocados; escalas estimadas.
+Selecciona cualquier combinación de resúmenes y ayudas, manuales, pregenerados, arsenal y aventuras. Los estados completo/parcial/sin importar incluyen sus recursos comunes. Solo se añaden documentos ausentes y se conservan los existentes. Las copias previas adicionales no se borran. La identidad depende de la procedencia, no del nombre o la carpeta.
 
-Actualizar desde una versión anterior
-- Esta versión reorganiza los journals (por apartados, sin facsímiles) y las escenas (una carpeta por aventura).
-- Repetir la importación conserva los documentos ya importados. Para usar la nueva organización en un mundo que ya importó el Kit, borra antes los journals y escenas importados del Kit (no los actores si ya tienen cambios de partida) y vuelve a importar.
+Resúmenes y ayudas crea únicamente dos journals (texto y gráfico), directamente en «Edgerunners · Mission Kit», con lectura para jugadores. Si ya importaste uno, se añade el que falta. El resto queda solo para el DJ: asigna cada PJ a su jugador. The Jacket contiene spoilers del anime.
+
+Actualizar desde1.3.0 no exige borrar los documentos del mundo. Se conservan sus cambios, consumos, inventario, notas, muros y ajustes. Los documentos principales se detectan como unidades completas; no se restituyen automáticamente cambios internos de sus páginas o inventarios.
+
+Mapas sin encuentros ni muros preparados; escalas aproximadas. Contenido para esta mesa, con permisos nativos de Foundry.

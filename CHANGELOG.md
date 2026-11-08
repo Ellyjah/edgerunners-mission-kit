@@ -1,3 +1,33 @@
+# 1.4.0 — 2026-11-08
+
+- Nuevo resumen de reglas: siete páginas,25 tablas y800 celdas.
+- Guía visual original de Night City2076 como journal de imagen en el mismo compendio.
+- Casilla «Resúmenes y ayudas», sola o combinada con otras partes; lectura para jugadores y ubicación en la raíz del módulo.
+- Detección completa/parcial de las siete selecciones y125 documentos. Reconoce importaciones manuales y conserva documentos renombrados o movidos.
+- Reimportar añade solo lo que falta, preservando fichas, inventario, notas, objetos y escenas. No crea carpetas vacías ni reconfigura escenas existentes.
+- Pruebas en Foundry12.343/REDv0.92.4/motor0.5.4: importación completa, repetición sin cambios y recuperación exacta de siete documentos ausentes.
+- Sin cambios en las mecánicas del motor ni en los compendios de actores, objetos, aventuras y escenas.
+
+# Revisión1.4.0-preview.3 — sin publicar
+
+- Detección completa/parcial para todas las selecciones y los125 documentos.
+- Reconoce procedencia de importaciones manuales y conserva documentos renombrados o movidos.
+- Repetir no crea carpetas vacías ni modifica vínculos de escenas ya existentes.
+
+# Revisión1.4.0-preview.2 — sin publicar
+
+- Guía visual original de Night City2076 añadida al compendio del resumen.
+- Casilla Resúmenes y ayudas: importa ambas entradas, solas o con otras partes.
+- Detecta importaciones parciales y conserva los cambios del DJ.
+- La selección exclusiva crea únicamente esos dos journals, sin añadir la guía del DJ.
+
+# Revisión1.4.0-preview.1 — sin publicar
+
+- Resumen compartido de reglas: un journal en la raíz, siete páginas y25 tablas.
+- Nueva selección de importación; aventuras y resto de permisos conservados.
+- Guía e instrucciones actualizadas; cifras internas de cobertura ajustadas a los documentos actuales.
+- Instalación provisional enV12 para revisión visual antes de commit, push y release.
+
 # Cambios
 
 ## 1.3.0 — 2026-11-06 (P03H, revisión de estructura)
