@@ -109,7 +109,8 @@ export async function importBundle(options={}){
     else targetFolder=packName==='resumen'?root:await folder(type,pack.metadata.label,root);
     const data=original.toObject();delete data._id;delete data._stats;
     data.folder=targetFolder.id;data.ownership={default:packName==='resumen'?2:0};data.flags['mission-kit-source'].module=ID;data.flags['mission-kit-source'].importedFrom=original.uuid;
-    if(type==='Scene'){data.active=false;data.navigation=false;data.ownership={default:0};}
+    // 1.4.1: las escenas se muestran en la barra de navegación (petición del director), sin activarse.
+    if(type==='Scene'){data.active=false;data.navigation=true;data.ownership={default:0};}
     const result=await resolveCreated(collection,data);report.created[type]=(report.created[type]||0)+1;if(type==='Scene')createdScenes.add(result.id);
     if(type==='Actor'){await prepareLoadedWeapons(result);if(result.type==='character')await prepareCharacter(result,humanity);}
     if(type==='JournalEntry')entries.set(key,result);
@@ -179,10 +180,20 @@ Hooks.on('renderSettings',(_app,html)=>{
 });
 Hooks.once('init',()=>{
  game.settings.register(ID,'showOnStart',{name:'Mostrar el selector de importación al iniciar',hint:'Abre al DJ la ventana «Preparar Mission Kit» al cargar el mundo. Se desmarca al importar o al pedir que no vuelva a mostrarse, y se vuelve a marcar si se desactiva el módulo.',scope:'world',config:true,type:Boolean,default:true});
+ // 1.4.1: marca interna del ajuste único de navegación de las escenas ya importadas (no visible).
+ game.settings.register(ID,'sceneNavigation141',{scope:'world',config:false,type:Boolean,default:false});
  game.settings.registerMenu(ID,'preparation',{name:'Preparar Mission Kit',label:'Abrir el selector de importación',hint:'Elige qué partes del Kit importar al mundo: manuales, aventuras, pregenerados y arsenal. Admite varias a la vez.',icon:'fas fa-book-open',type:MissionKitPreparation,restricted:true});
 });
 Hooks.once('ready',async()=>{
  if(game.user.isGM&&game.user===game.users.activeGM)await migrateIdentity();
+ // 1.4.1, una sola vez por mundo: las escenas del Kit ya importadas pasan a mostrarse en la barra de navegación.
+ // Solo se cambia esa opción; el resto de cada escena se conserva.
+ if(game.user.isGM&&game.user===game.users.activeGM&&!game.settings.get(ID,'sceneNavigation141')){
+  const updates=game.scenes.filter(s=>owned(s)&&!s.navigation).map(s=>({_id:s.id,navigation:true}));
+  if(updates.length)await Scene.updateDocuments(updates);
+  await game.settings.set(ID,'sceneNavigation141',true);
+  if(updates.length)ui.notifications.info('Mission Kit 1.4.1: '+(updates.length===1?'1 escena del Kit se muestra':updates.length+' escenas del Kit se muestran')+' ahora en la barra de navegación.');
+ }
  game.modules.get(ID).api=Object.freeze({openPreparation,importBundle,prepareCharacter,parts:PARTS.map(p=>p.id),getImportStatus,migrateIdentity});
  if(game.user.isGM&&game.user===game.users.activeGM&&game.settings.get(ID,'showOnStart'))openPreparation();
 });

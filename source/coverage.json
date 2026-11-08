@@ -1,6 +1,6 @@
 {
-  "edition": "P03L-release-140",
-  "version": "1.4.0",
+  "edition": "P03M-navegacion",
+  "version": "1.4.1",
   "module": "edgerunners-mission-kit",
   "baseEdition": "P03I-resumen",
   "baseVersion": "1.4.0-preview.1",

@@ -1,3 +1,10 @@
+# 1.4.1 — 2026-11-08
+
+- Todas las escenas se muestran en la barra de navegación, para cambiar de escena desde la propia barra (petición del director). En el compendio, las 29 escenas tienen marcada «Mostrar en la barra de navegación».
+- El asistente importa las escenas con esa opción marcada, aunque siguen sin activarse.
+- En los mundos donde ya se importaron, el DJ activo la marca automáticamente una sola vez al iniciar. Solo cambia esa opción; el resto de cada escena se conserva.
+- Sin más cambios: el resto de compendios, contenidos y mecánicas son idénticos a 1.4.0.
+
 # 1.4.0 — 2026-11-08
 
 - Nuevo resumen de reglas: siete páginas,25 tablas y800 celdas.

@@ -1,6 +1,6 @@
 {
-  "edition": "P03L-release-140",
-  "version": "1.4.0",
+  "edition": "P03M-navegacion",
+  "version": "1.4.1",
   "preview": false,
   "visualAcceptancePending": true,
   "privacyModel": "Native Foundry permissions selected by owner",
@@ -12,11 +12,12 @@
   "requiredEngine": "edgerunners-2070 >=0.5.1",
   "engineActuallyTested": "0.5.4",
   "requiredSystem": "cyberpunk-red-core v0.92.4",
-  "validation": "Passed KIT-DETECTION-20261108 on12.343/REDv0.92.4/engine0.5.4:125 documents, complete/partial detection, repeat no-op, seven absent documents recreated, retained edits unchanged.",
-  "deployment": "Release authorized by owner on2026-11-08; check synchronization evidence for verified commit,push,release and installation receipts.",
+  "validation": "P03M: 29 escenas con navigation=true y el resto del compendio idéntico a 1.4.0 (comparación por documento); prueba en Foundry en el banco 30013.",
+  "deployment": "Cambio y publicación pedidos por el director el 2026-11-08 (Claude Code; Codex detenido).",
   "evidence": "03-coordinacion/kit-deteccion-20261108/evidence/native.json",
   "previousVersionPreserved": true,
   "installationTarget": "V12",
-  "contentAndCompendiaUnchanged": true,
-  "releaseAuthorizedByOwner": true
+  "contentAndCompendiaUnchanged": false,
+  "releaseAuthorizedByOwner": true,
+  "scenesNavigationChanged": "1.4.1: navigation=true en las 29 escenas del compendio y en las importadas; ajuste único para las ya importadas (sceneNavigation141)."
 }

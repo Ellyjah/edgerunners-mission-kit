@@ -1,4 +1,4 @@
-# Edgerunners — Mission Kit 1.4.0
+# Edgerunners — Mission Kit 1.4.1
 
 Contenido para esta mesa. Módulo de Foundry VTT con los dos manuales del Mission Kit, Karaoke Night, The Jacket, siete pregenerados, PNJ, arsenal y escenas, adaptado a Cyberpunk RED completo y al motor Edgerunners 2070.
 
