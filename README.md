@@ -1,25 +1,45 @@
-# Edgerunners — Mission Kit 1.4.1
+# Edgerunners — Mission Kit (`edgerunners-mission-kit`)
 
-Contenido para esta mesa. Módulo de Foundry VTT con los dos manuales del Mission Kit, Karaoke Night, The Jacket, siete pregenerados, PNJ, arsenal y escenas, adaptado a Cyberpunk RED completo y al motor Edgerunners 2070.
+Módulo para **Foundry VTT 12** con el contenido del Mission Kit adaptado a **Cyberpunk RED** completo y al motor **Edgerunners 2070**: manuales, aventuras, pregenerados, PNJ, arsenal y escenas.
 
-## Requisitos
+**Repositorio privado.** Contiene material con derechos de terceros: no cambiar su visibilidad salvo de forma temporal para actualizar.
 
-- Foundry VTT 12; probado en12.343.
-- Cyberpunk RED – Core v0.92.4 o posterior compatible.
-- Edgerunners 2070 (`edgerunners-2070`)0.5.1 o posterior; probado con0.5.4 y libWrapper.
+## Qué hace
 
-## Preparar una partida
+**Contenido** (nueve compendios)
+- **Resúmenes y ayudas:** resumen de reglas (siete páginas, 25 tablas) y guía visual de Night City 2076. Los jugadores pueden leerlos.
+- **Guía del DJ**, **Libro de reglas** y **Manual del edgerunner**: los dos manuales del Mission Kit, por apartados.
+- **Aventuras:** Karaoke Night y The Jacket, para el DJ. The Jacket contiene revelaciones del anime.
+- **Escenas y mapas:** 29 escenas, todas visibles en la barra de navegación.
+- **Arsenal y hackeos rápidos:** objetos nativos de RED con capacidades del motor (armas inteligentes, de potencia y tecnológicas, munición inteligente mejorada, ciberequipo, neuropuertos…).
+- **Pregenerados y PNJ:** siete personajes con el equipo de sus folios y los PNJ de las aventuras.
 
-1. Instala el módulo y actívalo en tu mundo con sus dependencias.
-2. Abre **Preparar Mission Kit**, desde la ventana inicial o su configuración.
-3. Marca lo que quieras importar. Cada opción indica si está completa, parcial o sin importar y cuántos documentos faltan.
+**Asistente «Preparar Mission Kit»**
+- Se abre al activar el módulo o desde su configuración. Cada parte se elige con una casilla, que indica si está completa, parcial o sin importar.
+- Solo crea lo que falta: conserva los cambios de la mesa, aunque se renombren o muevan los documentos.
+- Respeta los permisos nativos de Foundry: los resúmenes son para todos y el resto, solo para el DJ.
 
-Solo se crean los documentos ausentes. Se conservan los cambios de la mesa, incluso al renombrar o mover documentos. Para reconocerlos debe mantenerse su procedencia. La detección considera journals, actores, objetos y escenas como documentos principales; preserva el inventario y las páginas editadas dentro de los existentes.
+## Dependencias
 
-**Resúmenes y ayudas** importa dos journals: el resumen textual de reglas y la guía visual de Night City2076. Pueden importarse solos o junto con otras partes. Aparecen directamente en **Edgerunners · Mission Kit** y los jugadores pueden leerlos. Los demás contenidos se importan solo para el DJ; asigna los PJ a sus jugadores. The Jacket contiene revelaciones del anime.
+| Tipo | Paquete | Versión |
+|---|---|---|
+| Plataforma | Foundry VTT | 12 (verificado 12.343) |
+| Sistema | Cyberpunk RED – Core (`cyberpunk-red-core`) | v0.92.4 o posterior compatible |
+| Módulo obligatorio | Edgerunners 2070 (`edgerunners-2070`) | 0.5.1 o posterior (probado hasta 0.5.6) |
+| Módulo obligatorio (a través del motor) | libWrapper (`lib-wrapper`) | cualquiera compatible con V12 |
 
-## Actualizar desde1.3.0
+**Se integra con (opcionales):**
+- `cyberpunk-tr-esp`: traducción de los compendios de RED.
+- `cyberpunk-red-core-esp`: libro básico en castellano para consulta.
 
-Con el mundo cerrado y una copia de seguridad, sustituye la carpeta del módulo y recarga el mundo. Conserva los documentos importados: seleccionar de nuevo una parte añade solo lo que falta y no sobrescribe tus cambios. Para añadir las dos ayudas basta marcar **Resúmenes y ayudas**. No necesitas borrar ni reimportar aventuras, fichas u objetos.
+**Lo usan:** `cyberpunk-generador`, de forma opcional, para la tienda de la «Partida de Edgerunners».
 
-Los mapas no incluyen encuentros o muros preparados; las escalas tácticas son estimadas. Se mantiene el modelo de permisos nativos de Foundry elegido para la mesa. Consulta `INSTALL.txt` y `CHANGELOG.md`.
+## Instalación
+
+Desde el ZIP de la release, o desde la URL del manifiesto mientras el repositorio esté público:
+
+```
+https://github.com/Ellyjah/edgerunners-mission-kit/releases/latest/download/module.json
+```
+
+Para actualizar, cierra el mundo y haz una copia de seguridad antes de sustituir el módulo. Al volver a abrir el mundo, el asistente añade solo lo que falte. Detalles en `INSTALL.txt`; historial en `CHANGELOG.md`.
