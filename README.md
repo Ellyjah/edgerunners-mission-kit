@@ -2,8 +2,6 @@
 
 Módulo para **Foundry VTT 12** con el contenido del Mission Kit adaptado a **Cyberpunk RED** completo y al motor **Edgerunners 2070**: manuales, aventuras, pregenerados, PNJ, arsenal y escenas.
 
-**Repositorio privado.** Contiene material con derechos de terceros: no cambiar su visibilidad salvo de forma temporal para actualizar.
-
 ## Qué hace
 
 **Contenido** (nueve compendios)
