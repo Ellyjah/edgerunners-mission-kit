@@ -11,6 +11,7 @@ Módulo para **Foundry VTT 12** con el contenido del Mission Kit adaptado a **Cy
 - **Escenas y mapas:** 29 escenas, todas visibles en la barra de navegación.
 - **Arsenal y hackeos rápidos:** objetos nativos de RED con capacidades del motor (armas inteligentes, de potencia y tecnológicas, munición inteligente mejorada, ciberequipo, neuropuertos…).
 - **Pregenerados y PNJ:** siete personajes con el equipo de sus folios y los PNJ de las aventuras.
+- **Dispositivos hackeables** de las aventuras (cámaras, foco, ascensor y la torreta del AV), para la consola «Red 2070» del motor.
 
 **Asistente «Preparar Mission Kit»**
 - Se abre al activar el módulo o desde su configuración. Cada parte se elige con una casilla, que indica si está completa, parcial o sin importar.
@@ -23,7 +24,7 @@ Módulo para **Foundry VTT 12** con el contenido del Mission Kit adaptado a **Cy
 |---|---|---|
 | Plataforma | Foundry VTT | 12 (verificado 12.343) |
 | Sistema | Cyberpunk RED – Core (`cyberpunk-red-core`) | v0.92.4 o posterior compatible |
-| Módulo obligatorio | Edgerunners 2070 (`edgerunners-2070`) | 0.5.1 o posterior (probado hasta 0.5.6) |
+| Módulo obligatorio | Edgerunners 2070 (`edgerunners-2070`) | 0.6.0 o posterior |
 | Módulo obligatorio (a través del motor) | libWrapper (`lib-wrapper`) | cualquiera compatible con V12 |
 
 **Se integra con (opcionales):**

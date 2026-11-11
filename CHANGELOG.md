@@ -1,3 +1,11 @@
+# 1.5.0 — 2026-11-11
+
+- Dispositivos hackeables de las aventuras, para la consola «Red 2070» del motor 0.6.0: cámara de la puerta trasera (Karaoke Night, VD 8), foco industrial (VD 6), cámara de seguridad maltrecha (VD 9), ascensor de mantenimiento averiado (VD 9) y torreta del AV (VD 12) en The Jacket. Se importan con su aventura, en la subcarpeta «Dispositivos» de sus PNJ.
+- La torreta del AV se puede controlar: al hackearla, el jugador del netrunner recibe la propiedad de su ficha y dispara con la tirada normal de RED (base 12 en Armas pesadas, 6d6, CdT 1, tres disparos). Al liberarla desde la consola recupera sus permisos. El Kit no indica su tabla de VD: usa la de fusil de asalto.
+- «Perro del infierno», como en el libro básico, en lugar de «Sabueso» en los ejemplos de arquitecturas de neuropuerto.
+- Nota del DJ en Adam Smasher: el regenerador de hielo personal no está automatizado.
+- Requiere Edgerunners 2070 0.6.0.
+
 # 1.4.1 — 2026-11-08
 
 - Todas las escenas se muestran en la barra de navegación, para cambiar de escena desde la propia barra (petición del director). En el compendio, las 29 escenas tienen marcada «Mostrar en la barra de navegación».

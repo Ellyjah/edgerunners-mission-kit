@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "module": "edgerunners-mission-kit",
-  "version": "1.4.1",
+  "version": "1.5.0",
   "parts": [
     "resumen",
     "reglas",
@@ -1140,6 +1140,51 @@
       "uuid": "Compendium.edgerunners-mission-kit.escenas.Scene.1fa8babdc75dfaaa",
       "documentName": "Scene",
       "pack": "escenas",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "karaoke:device:camera",
+      "uuid": "Compendium.edgerunners-mission-kit.actores.Actor.e946617a8016584e",
+      "documentName": "Actor",
+      "pack": "actores",
+      "parts": [
+        "karaoke"
+      ]
+    },
+    {
+      "key": "jacket:device:spotlight",
+      "uuid": "Compendium.edgerunners-mission-kit.actores.Actor.bcc15cf42b6ff373",
+      "documentName": "Actor",
+      "pack": "actores",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "jacket:device:camera",
+      "uuid": "Compendium.edgerunners-mission-kit.actores.Actor.71e57b1901071a10",
+      "documentName": "Actor",
+      "pack": "actores",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "jacket:device:elevator",
+      "uuid": "Compendium.edgerunners-mission-kit.actores.Actor.29b06f1a586a7e56",
+      "documentName": "Actor",
+      "pack": "actores",
+      "parts": [
+        "jacket"
+      ]
+    },
+    {
+      "key": "jacket:device:turret",
+      "uuid": "Compendium.edgerunners-mission-kit.actores.Actor.4303aaad837da663",
+      "documentName": "Actor",
+      "pack": "actores",
       "parts": [
         "jacket"
       ]

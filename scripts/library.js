@@ -104,6 +104,8 @@ export async function importBundle(options={}){
     const group=type==='Actor'?actorGroup(key):null;
     let targetFolder;
     if(type==='Actor')targetFolder=await folder(type,{pregens:'01 · Pregenerados',karaoke:'02 · Karaoke Night · PNJ',jacket:'03 · The Jacket · PNJ'}[group],root);
+    // 1.5.0: dispositivos hackeables de cada aventura en su propia subcarpeta.
+    if(type==='Actor'&&key.includes(':device:'))targetFolder=await folder(type,{karaoke:'Karaoke Night · Dispositivos',jacket:'The Jacket · Dispositivos'}[group],targetFolder);
     else if(type==='Scene'){const[s,o]=SCENE_SECTION[sceneGroup(provenance)];targetFolder=await folder(type,s,root,o);}
     else if(type==='Item'){const sub=original.folder;const base=await folder(type,pack.metadata.label,root);targetFolder=sub?await folder(type,sub.name,base,sub.sort??0):base;}
     else targetFolder=packName==='resumen'?root:await folder(type,pack.metadata.label,root);
