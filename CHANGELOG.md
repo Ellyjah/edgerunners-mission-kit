@@ -1,3 +1,8 @@
+# 1.5.1 — 2026-11-11
+
+- Corrige un error de la 1.5.0 en el importador: los pregenerados y los PNJ se colocaban todos en una carpeta «07 · Pregenerados y PNJ» en lugar de en «01 · Pregenerados», «02 · Karaoke Night · PNJ» y «03 · The Jacket · PNJ». Los dispositivos siguen en su subcarpeta de cada aventura. Escenas, objetos y journals no estaban afectados.
+- Sin más cambios: compendios y contenidos idénticos a 1.5.0.
+
 # 1.5.0 — 2026-11-11
 
 - Dispositivos hackeables de las aventuras, para la consola «Red 2070» del motor 0.6.0: cámara de la puerta trasera (Karaoke Night, VD 8), foco industrial (VD 6), cámara de seguridad maltrecha (VD 9), ascensor de mantenimiento averiado (VD 9) y torreta del AV (VD 12) en The Jacket. Se importan con su aventura, en la subcarpeta «Dispositivos» de sus PNJ.
