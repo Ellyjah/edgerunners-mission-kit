@@ -1,3 +1,8 @@
+# 1.5.2 — 2026-11-11
+
+- Ventana «Preparar Mission Kit» con la paleta de Edgerunners, la de las hojas 2070 (amarillo, lima, verde y negro), en lugar del carmesí. Mismo diseño y opciones; el botón de importar usa el degradado con texto negro.
+- Sin más cambios.
+
 # 1.5.1 — 2026-11-11
 
 - Corrige un error de la 1.5.0 en el importador: los pregenerados y los PNJ se colocaban todos en una carpeta «07 · Pregenerados y PNJ» en lugar de en «01 · Pregenerados», «02 · Karaoke Night · PNJ» y «03 · The Jacket · PNJ». Los dispositivos siguen en su subcarpeta de cada aventura. Escenas, objetos y journals no estaban afectados.

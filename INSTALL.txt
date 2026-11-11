@@ -1,4 +1,4 @@
-EDGERUNNERS — MISSION KIT 1.5.1
+EDGERUNNERS — MISSION KIT 1.5.2
 
 Requisitos: Foundry VTT12 (probado12.343), Cyberpunk RED – Core v0.92.4 y Edgerunners 2070 >=0.6.0 con libWrapper.
 
