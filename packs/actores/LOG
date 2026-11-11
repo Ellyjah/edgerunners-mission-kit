@@ -1,17 +1,14 @@
-2026/11/11-03:28:11.642 2a5c Recovering log #17
-2026/11/11-03:28:11.642 2a5c Level-0 table #20: started
-2026/11/11-03:28:11.646 2a5c Level-0 table #20: 66548 bytes OK
-2026/11/11-03:28:11.651 2a5c Delete type=0 #17
-2026/11/11-03:28:11.651 2a5c Delete type=3 #15
-2026/11/11-03:28:11.675 404c Level-0 table #23: started
-2026/11/11-03:28:11.679 404c Level-0 table #23: 16507 bytes OK
-2026/11/11-03:28:11.679 404c Delete type=0 #21
-2026/11/11-03:28:11.679 404c Manual compaction at level-0 from '!' @ 72057594037927935 : 1 .. '~' @ 0 : 0; will stop at '!actors.items!e946617a8016584e.c7d93beada184fd4' @ 1417 : 1
-2026/11/11-03:28:11.679 404c Compacting 2@0 + 1@1 files
-2026/11/11-03:28:11.691 404c Generated table #24@0: 930 keys, 560151 bytes
-2026/11/11-03:28:11.692 404c Compacted 2@0 + 1@1 files => 560151 bytes
-2026/11/11-03:28:11.693 404c compacted to: files[ 0 1 0 0 0 0 0 ]
-2026/11/11-03:28:11.693 404c Delete type=2 #18
-2026/11/11-03:28:11.693 404c Delete type=2 #20
-2026/11/11-03:28:11.693 404c Delete type=2 #23
-2026/11/11-03:28:11.694 404c Manual compaction at level-0 from '!actors.items!e946617a8016584e.c7d93beada184fd4' @ 1417 : 1 .. '~' @ 0 : 0; will stop at (end)
+2026/11/11-23:01:21.369 4e0c Recovering log #22
+2026/11/11-23:01:21.380 4e0c Delete type=0 #22
+2026/11/11-23:01:21.380 4e0c Delete type=3 #19
+2026/11/11-23:01:21.415 5a90 Level-0 table #28: started
+2026/11/11-23:01:21.419 5a90 Level-0 table #28: 29547 bytes OK
+2026/11/11-23:01:21.420 5a90 Delete type=0 #26
+2026/11/11-23:01:21.421 5a90 Manual compaction at level-0 from '!' @ 72057594037927935 : 1 .. '~' @ 0 : 0; will stop at '!actors!f7b9e64fd254f224' @ 1436 : 1
+2026/11/11-23:01:21.421 5a90 Compacting 1@0 + 1@1 files
+2026/11/11-23:01:21.433 5a90 Generated table #29@0: 930 keys, 560244 bytes
+2026/11/11-23:01:21.433 5a90 Compacted 1@0 + 1@1 files => 560244 bytes
+2026/11/11-23:01:21.434 5a90 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/11/11-23:01:21.435 5a90 Delete type=2 #24
+2026/11/11-23:01:21.436 5a90 Delete type=2 #28
+2026/11/11-23:01:21.437 5a90 Manual compaction at level-0 from '!actors!f7b9e64fd254f224' @ 1436 : 1 .. '~' @ 0 : 0; will stop at (end)

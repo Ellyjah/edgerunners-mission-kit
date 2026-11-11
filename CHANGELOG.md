@@ -1,3 +1,10 @@
+# 1.5.3 — 2026-11-11
+
+- Imágenes de alta calidad de los siete pregenerados (aportadas por el director):
+  - ficha: la ilustración completa, en `assets/pregens/<nombre>.webp` (1600 px de alto como máximo);
+  - token: solo el retrato, recortado de la ilustración nueva, circular con fondo blanco y borde negro, a 400 px (antes 150 px). Conserva el nombre de archivo, así que los tokens ya colocados y los actores importados lo muestran sin reimportar.
+- Sin más cambios.
+
 # 1.5.2 — 2026-11-11
 
 - Ventana «Preparar Mission Kit» con la paleta de Edgerunners, la de las hojas 2070 (amarillo, lima, verde y negro), en lugar del carmesí. Mismo diseño y opciones; el botón de importar usa el degradado con texto negro.
