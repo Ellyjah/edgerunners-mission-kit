@@ -1,9 +1,9 @@
 {
-  "edition": "P03M-navegacion",
-  "version": "1.4.1",
+  "edition": "P03O-ayudas-sistema",
+  "version": "1.5.4",
   "module": "edgerunners-mission-kit",
   "baseEdition": "P03I-resumen",
-  "baseVersion": "1.4.0-preview.1",
+  "baseVersion": "1.5.3",
   "sources": {
     "rules": {
       "file": "Edgerunners/CEMK_Libro_de_Reglas_ES_Final.pdf",
@@ -368,14 +368,14 @@
   },
   "counts": {
     "journals": 27,
-    "pages": 165,
+    "pages": 169,
     "textPages": 164,
-    "imagePages": 1,
+    "imagePages": 5,
     "actors": 22,
     "items": 47,
     "embeddedActorItems": 880,
     "scenes": 29,
-    "summaryPages": 8,
+    "summaryPages": 12,
     "summaryTables": 25,
     "summaryCells": 800,
     "summaryJournals": 2
@@ -391,7 +391,7 @@
     "system": "v0.92.4",
     "wholeKitAuditRepeated": false,
     "evidence": "03-coordinacion/kit-deteccion-20261108/evidence/native.json",
-    "visualAidAndCombinedImport": "Passed KIT-AIDS-20261108: native image, exclusive UI import, combined UI import, partial completion, preservation, player permissions.",
+    "visualAidAndCombinedImport": "KIT-AYUDAS-20261117 passed: five native image pages, folder in pack and world, exclusive aid import, repeated/partial import and existing-copy preservation, GM/player reading; Foundry12.343 / REDv0.92.4 / engine0.7.0.",
     "importDetection": "Passed KIT-DETECTION-20261108:125 entries, seven complete/partial selections, native manual imports, full-repeat preservation, seven missing documents restored, UUID fallback, preexisting extra copy preserved."
   },
   "limitations": [
@@ -401,12 +401,45 @@
     "The supplied summary and visual aid are preserved; they do not change the engine rules. Full-module import tests and individual editorial audits are documented separately."
   ],
   "visualAid": {
-    "file": "documentos/Edgerunners/Aventuras/imagenes/ayudas/Guía rápida de Night City 2076.png",
-    "sha256": "28f09d0c9ba9ce606e1593c8abc1bcc620fd81a82433eaafca392a68f4159ab9",
-    "originalDimensions": [
-      1024,
-      1536
-    ]
+    "images": [
+      {
+        "source": "documentos/Edgerunners/Aventuras/imagenes/ayudas/01- sistema.png",
+        "sourceSha256": "aa9dffae93829fe925a23cd4f0454be81f26883b7e3a6d6b2696987168df999b",
+        "asset": "assets/aids/sistema.png",
+        "width": 1491,
+        "height": 1055
+      },
+      {
+        "source": "documentos/Edgerunners/Aventuras/imagenes/ayudas/02- combate.png",
+        "sourceSha256": "437bcbd1494c6009218fe38b0eafddaccf8c4b0355575f54d683f48e13a9b78a",
+        "asset": "assets/aids/combate.png",
+        "width": 3508,
+        "height": 2480
+      },
+      {
+        "source": "documentos/Edgerunners/Aventuras/imagenes/ayudas/03- dano y heridas.png",
+        "sourceSha256": "4bbb31f21fedbd3b0c596fb24020e8ff961031605cebe61628631f94be6fdf9d",
+        "asset": "assets/aids/dano-heridas.png",
+        "width": 1491,
+        "height": 1055
+      },
+      {
+        "source": "documentos/Edgerunners/Aventuras/imagenes/ayudas/04- netrunning.png",
+        "sourceSha256": "d798eae60e1b153116686a0e0fefba316350a0bff376b6d49d8c56d3904d0f61",
+        "asset": "assets/aids/netrunning.png",
+        "width": 1491,
+        "height": 1055
+      },
+      {
+        "source": "documentos/Edgerunners/Aventuras/imagenes/ayudas/05- ciberequipo y humaninda.png",
+        "sourceSha256": "5d843e63e9452f12b2a2493be1f8f41ae5cca74fea005f152808d0e582bdbd9b",
+        "asset": "assets/aids/ciberequipo-humanidad.png",
+        "width": 3508,
+        "height": 2480
+      }
+    ],
+    "pages": 5,
+    "folder": "Ayudas del sistema"
   },
   "importDetection": {
     "catalog": "source/import-catalog.json",

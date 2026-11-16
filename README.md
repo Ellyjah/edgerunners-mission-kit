@@ -5,7 +5,7 @@ Módulo para **Foundry VTT 12** con el contenido del Mission Kit adaptado a **Cy
 ## Qué hace
 
 **Contenido** (nueve compendios)
-- **Resúmenes y ayudas:** resumen de reglas (siete páginas, 25 tablas) y guía visual de Night City 2076. Los jugadores pueden leerlos.
+- **Resúmenes y ayudas:** resumen de reglas (siete páginas, 25 tablas) y guía visual de Night City 2076 con cinco páginas de imagen. Ambos se agrupan en «Ayudas del sistema». Los jugadores pueden leerlos.
 - **Guía del DJ**, **Libro de reglas** y **Manual del edgerunner**: los dos manuales del Mission Kit, por apartados.
 - **Aventuras:** Karaoke Night y The Jacket, para el DJ. The Jacket contiene revelaciones del anime.
 - **Escenas y mapas:** 29 escenas, todas visibles en la barra de navegación.
@@ -42,3 +42,5 @@ https://github.com/Ellyjah/edgerunners-mission-kit/releases/latest/download/modu
 ```
 
 Para actualizar, cierra el mundo y haz una copia de seguridad antes de sustituir el módulo. Al volver a abrir el mundo, el asistente añade solo lo que falte. Detalles en `INSTALL.txt`; historial en `CHANGELOG.md`.
+
+Versión 1.5.4: el resumen visual contiene Sistema, Combate, Daño y heridas, Netrunning y Ciberequipo y Humanidad, en ese orden. La detección general conserva cualquier copia existente. Para sustituir una copia antigua, el DJ puede borrarla manualmente y volver a importar Resúmenes y ayudas. Las nuevas importaciones de ambos journals van a Ayudas del sistema.

@@ -2,7 +2,7 @@
   {
     "_id": "29c7e7a3038ce37a",
     "name": "Cyberpunk RED · Edgerunners (2076) — Resumen de reglas",
-    "folder": null,
+    "folder": "dad7c8c22e8b046d",
     "sort": 0,
     "ownership": {
       "default": 2
@@ -204,7 +204,7 @@
   {
     "_id": "7fc61035c07126c1",
     "name": "Guía rápida de Night City 2076 · Resumen visual",
-    "folder": null,
+    "folder": "dad7c8c22e8b046d",
     "sort": 100000,
     "ownership": {
       "default": 2
@@ -213,15 +213,51 @@
       "mission-kit-source": {
         "module": "edgerunners-mission-kit",
         "key": "kit:summary:visual",
-        "edition": "P03J-ayudas",
-        "source": "documentos/Edgerunners/Aventuras/imagenes/ayudas/Guía rápida de Night City 2076.png",
-        "sourceSha256": "28f09d0c9ba9ce606e1593c8abc1bcc620fd81a82433eaafca392a68f4159ab9"
+        "edition": "P03O-ayudas-sistema",
+        "source": "documentos/Edgerunners/Aventuras/imagenes/ayudas",
+        "sources": [
+          {
+            "source": "documentos/Edgerunners/Aventuras/imagenes/ayudas/01- sistema.png",
+            "sourceSha256": "aa9dffae93829fe925a23cd4f0454be81f26883b7e3a6d6b2696987168df999b",
+            "asset": "assets/aids/sistema.png",
+            "width": 1491,
+            "height": 1055
+          },
+          {
+            "source": "documentos/Edgerunners/Aventuras/imagenes/ayudas/02- combate.png",
+            "sourceSha256": "437bcbd1494c6009218fe38b0eafddaccf8c4b0355575f54d683f48e13a9b78a",
+            "asset": "assets/aids/combate.png",
+            "width": 3508,
+            "height": 2480
+          },
+          {
+            "source": "documentos/Edgerunners/Aventuras/imagenes/ayudas/03- dano y heridas.png",
+            "sourceSha256": "4bbb31f21fedbd3b0c596fb24020e8ff961031605cebe61628631f94be6fdf9d",
+            "asset": "assets/aids/dano-heridas.png",
+            "width": 1491,
+            "height": 1055
+          },
+          {
+            "source": "documentos/Edgerunners/Aventuras/imagenes/ayudas/04- netrunning.png",
+            "sourceSha256": "d798eae60e1b153116686a0e0fefba316350a0bff376b6d49d8c56d3904d0f61",
+            "asset": "assets/aids/netrunning.png",
+            "width": 1491,
+            "height": 1055
+          },
+          {
+            "source": "documentos/Edgerunners/Aventuras/imagenes/ayudas/05- ciberequipo y humaninda.png",
+            "sourceSha256": "5d843e63e9452f12b2a2493be1f8f41ae5cca74fea005f152808d0e582bdbd9b",
+            "asset": "assets/aids/ciberequipo-humanidad.png",
+            "width": 3508,
+            "height": 2480
+          }
+        ]
       }
     },
     "pages": [
       {
         "_id": "16fe0c588dfa1c49",
-        "name": "Guía rápida de Night City 2076",
+        "name": "Sistema",
         "type": "image",
         "sort": 100000,
         "title": {
@@ -231,16 +267,121 @@
         "ownership": {
           "default": -1
         },
-        "src": "modules/edgerunners-mission-kit/assets/aids/night-city-2076.png",
+        "src": "modules/edgerunners-mission-kit/assets/aids/sistema.png",
         "image": {
-          "caption": "Guía rápida de Night City 2076"
+          "caption": "Sistema"
         },
         "flags": {
           "mission-kit-source": {
             "module": "edgerunners-mission-kit",
             "key": "kit:summary:visual:page",
-            "edition": "P03J-ayudas",
-            "sourceSha256": "28f09d0c9ba9ce606e1593c8abc1bcc620fd81a82433eaafca392a68f4159ab9"
+            "edition": "P03O-ayudas-sistema",
+            "source": "documentos/Edgerunners/Aventuras/imagenes/ayudas/01- sistema.png",
+            "sourceSha256": "aa9dffae93829fe925a23cd4f0454be81f26883b7e3a6d6b2696987168df999b"
+          }
+        }
+      },
+      {
+        "_id": "23d6276ebfbda4da",
+        "name": "Combate",
+        "type": "image",
+        "sort": 200000,
+        "title": {
+          "show": false,
+          "level": 1
+        },
+        "ownership": {
+          "default": -1
+        },
+        "src": "modules/edgerunners-mission-kit/assets/aids/combate.png",
+        "image": {
+          "caption": "Combate"
+        },
+        "flags": {
+          "mission-kit-source": {
+            "module": "edgerunners-mission-kit",
+            "key": "kit:summary:visual:combate",
+            "edition": "P03O-ayudas-sistema",
+            "source": "documentos/Edgerunners/Aventuras/imagenes/ayudas/02- combate.png",
+            "sourceSha256": "437bcbd1494c6009218fe38b0eafddaccf8c4b0355575f54d683f48e13a9b78a"
+          }
+        }
+      },
+      {
+        "_id": "e3fc13c12165a755",
+        "name": "Daño y heridas",
+        "type": "image",
+        "sort": 300000,
+        "title": {
+          "show": false,
+          "level": 1
+        },
+        "ownership": {
+          "default": -1
+        },
+        "src": "modules/edgerunners-mission-kit/assets/aids/dano-heridas.png",
+        "image": {
+          "caption": "Daño y heridas"
+        },
+        "flags": {
+          "mission-kit-source": {
+            "module": "edgerunners-mission-kit",
+            "key": "kit:summary:visual:dano-heridas",
+            "edition": "P03O-ayudas-sistema",
+            "source": "documentos/Edgerunners/Aventuras/imagenes/ayudas/03- dano y heridas.png",
+            "sourceSha256": "4bbb31f21fedbd3b0c596fb24020e8ff961031605cebe61628631f94be6fdf9d"
+          }
+        }
+      },
+      {
+        "_id": "80a33ae2b3fe3ced",
+        "name": "Netrunning",
+        "type": "image",
+        "sort": 400000,
+        "title": {
+          "show": false,
+          "level": 1
+        },
+        "ownership": {
+          "default": -1
+        },
+        "src": "modules/edgerunners-mission-kit/assets/aids/netrunning.png",
+        "image": {
+          "caption": "Netrunning"
+        },
+        "flags": {
+          "mission-kit-source": {
+            "module": "edgerunners-mission-kit",
+            "key": "kit:summary:visual:netrunning",
+            "edition": "P03O-ayudas-sistema",
+            "source": "documentos/Edgerunners/Aventuras/imagenes/ayudas/04- netrunning.png",
+            "sourceSha256": "d798eae60e1b153116686a0e0fefba316350a0bff376b6d49d8c56d3904d0f61"
+          }
+        }
+      },
+      {
+        "_id": "d8379db87ce0530e",
+        "name": "Ciberequipo y Humanidad",
+        "type": "image",
+        "sort": 500000,
+        "title": {
+          "show": false,
+          "level": 1
+        },
+        "ownership": {
+          "default": -1
+        },
+        "src": "modules/edgerunners-mission-kit/assets/aids/ciberequipo-humanidad.png",
+        "image": {
+          "caption": "Ciberequipo y Humanidad"
+        },
+        "flags": {
+          "mission-kit-source": {
+            "module": "edgerunners-mission-kit",
+            "key": "kit:summary:visual:ciberequipo-humanidad",
+            "edition": "P03O-ayudas-sistema",
+            "source": "documentos/Edgerunners/Aventuras/imagenes/ayudas/05- ciberequipo y humaninda.png",
+            "sourceSha256": "5d843e63e9452f12b2a2493be1f8f41ae5cca74fea005f152808d0e582bdbd9b"
           }
         }
       }

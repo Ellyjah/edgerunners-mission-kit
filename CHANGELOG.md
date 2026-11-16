@@ -1,3 +1,9 @@
+# 1.5.4 — Ayudas del sistema
+
+- Resumen visual con cinco páginas de imagen, en el orden aportado y con nombres sin numeración añadida.
+- Ambos journals de ayudas en Ayudas del sistema, dentro del compendio y al importarlos al mundo.
+- Se utiliza la detección general de contenidos.
+
 # 1.5.3 — 2026-11-11
 
 - Imágenes de alta calidad de los siete pregenerados (aportadas por el director):

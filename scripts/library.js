@@ -6,7 +6,7 @@ let importing=false;
 
 // Parts the GM can select in the preparation window (multiple selection).
 const PARTS=[
- {id:'resumen',label:'Resúmenes y ayudas',hint:'Importa los dos journals: resumen de reglas y guía visual de Night City 2076. Ambos quedan en la carpeta principal, con lectura para los jugadores.'},
+ {id:'resumen',label:'Resúmenes y ayudas',hint:'Importa los dos journals: resumen de reglas y guía visual de Night City 2076. Ambos quedan en la subcarpeta Ayudas del sistema, con lectura para los jugadores.'},
  {id:'reglas',label:'Libro de reglas',hint:'Reglas introductorias, conversión a los años 2070, arsenal y tarjetas de referencia.'},
  {id:'manual',label:'Manual del edgerunner',hint:'Night City, jerga, cronología, biografías y glosario.'},
  {id:'pregens',label:'Personajes pregenerados',hint:'Los siete PJ con su equipo. La Humanidad inicial se aplica según el criterio elegido abajo.'},
@@ -110,7 +110,7 @@ export async function importBundle(options={}){
     }
     else if(type==='Scene'){const[s,o]=SCENE_SECTION[sceneGroup(provenance)];targetFolder=await folder(type,s,root,o);}
     else if(type==='Item'){const sub=original.folder;const base=await folder(type,pack.metadata.label,root);targetFolder=sub?await folder(type,sub.name,base,sub.sort??0):base;}
-    else targetFolder=packName==='resumen'?root:await folder(type,pack.metadata.label,root);
+    else targetFolder=await folder(type,packName==='resumen'?'Ayudas del sistema':pack.metadata.label,root);
     const data=original.toObject();delete data._id;delete data._stats;
     data.folder=targetFolder.id;data.ownership={default:packName==='resumen'?2:0};data.flags['mission-kit-source'].module=ID;data.flags['mission-kit-source'].importedFrom=original.uuid;
     // 1.4.1: las escenas se muestran en la barra de navegación (petición del director), sin activarse.
