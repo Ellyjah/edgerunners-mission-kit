@@ -1,3 +1,8 @@
+# 1.5.5 — 2026-11-17 · carpetas en verde
+
+- Las carpetas del Kit (mundo y compendios) usan el verde de la paleta Edgerunners (`#70b931`) en lugar del rojo de RED, que queda para el Core.
+- Al volver a preparar el Kit en un mundo, las carpetas del Kit que conserven el rojo anterior pasan a verde; un color elegido por el DJ no se toca.
+
 # 1.5.4 — Ayudas del sistema
 
 - Resumen visual con cinco páginas de imagen, en el orden aportado y con nombres sin numeración añadida.

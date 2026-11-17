@@ -1,6 +1,8 @@
 import {migrateIdentity} from './identity.js';
 import {getImportStatus,findImported} from './import-status.js';
 const ID='edgerunners-mission-kit',ENGINE='edgerunners-2070';
+// Carpetas en el verde de la paleta Edgerunners (1.5.5); el Core conserva el rojo de RED.
+const COLOR='#70b931',LEGACY_COLOR='#8f2738';
 const owned=d=>d?.flags?.['mission-kit-source']?.module===ID;
 let importing=false;
 
@@ -54,8 +56,8 @@ async function resolveCreated(collection,data,options={}){
 async function folder(type,section,parent=null,sort=0){
  const key='folder:'+type+':'+section;
  const current=game.folders.find(f=>f.type===type&&owned(f)&&f.flags['mission-kit-source'].key===key);
- if(current)return current;
- return Folder.create({name:section,type,folder:parent?.id??null,color:'#8f2738',sorting:'m',sort,flags:{'mission-kit-source':{module:ID,key}}});
+ if(current){if(current._source.color===LEGACY_COLOR)await current.update({color:COLOR});return current;}
+ return Folder.create({name:section,type,folder:parent?.id??null,color:COLOR,sorting:'m',sort,flags:{'mission-kit-source':{module:ID,key}}});
 }
 
 export async function prepareCharacter(actor,policy){
@@ -126,6 +128,11 @@ export async function importBundle(options={}){
    const g=sceneGroup(scene.flags['mission-kit-source']);const a=g==='generic'?adventures[0]:g;
    const entry=a&&sel.has(a)?entryFor(a):null;if(entry)await scene.update({journal:entry.id});
   }
+  // Carpetas del Kit que conservan el rojo anterior a 1.5.5: pasan al verde (un color elegido por el DJ no se toca).
+  // También la carpeta de compendios del Kit (Foundry la crea una vez desde module.json): se localiza por sus compendios.
+  const packFolders=new Set(game.packs.filter(p=>p.metadata.packageName===ID).map(p=>p.folder?.id).filter(Boolean));
+  const legacy=game.folders.filter(f=>(owned(f)||packFolders.has(f.id))&&f._source.color===LEGACY_COLOR);
+  if(legacy.length)await Folder.updateDocuments(legacy.map(f=>({_id:f.id,color:COLOR})));
   ui.notifications.info('Mission Kit preparado. Se han conservado los documentos que ya existían.');return report;
  }finally{importing=false;}
 }
