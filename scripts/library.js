@@ -74,6 +74,15 @@ export async function prepareCharacter(actor,policy){
  if(actor.system.derivedStats.humanity.max!==h.maximum)throw Error('Revisar el límite de Humanidad de '+actor.name);
 }
 
+// 1.5.7 (H02): preparación de un actor recién importado. La marca preparePending se pone al crearlo y se quita al
+// terminar; si la importación se interrumpe, el siguiente intento la completa. Una ficha ya preparada (sin la marca),
+// aunque se haya editado en partida, no se toca.
+async function finishActor(actor,humanity){
+ await prepareLoadedWeapons(actor);
+ if(actor.type==='character')await prepareCharacter(actor,humanity);
+ await actor.update({'flags.mission-kit-source.-=preparePending':null});
+}
+
 // Accepts {parts:[...], humanity} (1.1) or the 1.0 form {adventure, includeLibrary, humanity}.
 export async function importBundle(options={}){
  let parts=options.parts;const humanity=options.humanity??'creation';
@@ -101,7 +110,12 @@ export async function importBundle(options={}){
     if(type==='Actor'&&!sel.has(actorGroup(key)))continue;
     if(type==='Scene'){const g=sceneGroup(provenance);if(g==='generic'?!adventures.length:!sel.has(g))continue;}
     const previous=findImported(collection,{key,uuid:original.uuid});
-    if(previous){report.preserved[type]=(report.preserved[type]||0)+1;if(type==='JournalEntry')entries.set(key,previous);continue;}
+    if(previous){
+     report.preserved[type]=(report.preserved[type]||0)+1;if(type==='JournalEntry')entries.set(key,previous);
+     // 1.5.7 (H02): un actor creado en un intento interrumpido termina aquí su preparación pendiente.
+     if(type==='Actor'&&previous.flags?.['mission-kit-source']?.preparePending){await finishActor(previous,humanity);report.completed=(report.completed||0)+1;}
+     continue;
+    }
     const root=await folder(type,'Edgerunners · Mission Kit');
     const group=type==='Actor'?actorGroup(key):null;
     let targetFolder;
@@ -117,8 +131,9 @@ export async function importBundle(options={}){
     data.folder=targetFolder.id;data.ownership={default:packName==='resumen'?2:0};data.flags['mission-kit-source'].module=ID;data.flags['mission-kit-source'].importedFrom=original.uuid;
     // 1.4.1: las escenas se muestran en la barra de navegación (petición del director), sin activarse.
     if(type==='Scene'){data.active=false;data.navigation=true;data.ownership={default:0};}
+    if(type==='Actor')data.flags['mission-kit-source'].preparePending=true;
     const result=await resolveCreated(collection,data);report.created[type]=(report.created[type]||0)+1;if(type==='Scene')createdScenes.add(result.id);
-    if(type==='Actor'){await prepareLoadedWeapons(result);if(result.type==='character')await prepareCharacter(result,humanity);}
+    if(type==='Actor')await finishActor(result,humanity);
     if(type==='JournalEntry')entries.set(key,result);
    }
   }

@@ -1,3 +1,8 @@
+# 1.5.7 — 2026-11-17 · preparación pendiente de los pregenerados
+
+- Corrección H02 de la auditoría global de Codex. Si una importación se interrumpe después de crear un personaje y antes de prepararlo (armas cargadas y Humanidad inicial elegida), el siguiente intento completa esa preparación en lugar de dar el personaje por conservado.
+- Los actores llevan una marca de preparación pendiente desde que se crean hasta que se preparan. Las fichas ya preparadas, aunque se editen en partida, no se tocan.
+
 # 1.5.6 — 2026-11-17 · muros y luces de Karaoke Night
 
 - «Mapa · Bouncing Benny’s»: 24 muros, 8 puertas y 12 luces, con nivel de oscuridad 0,8.
