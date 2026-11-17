@@ -1,5 +1,15 @@
-2026/11/07-00:53:48.489473 7f88dbf080 Recovering log #11
-2026/11/07-00:53:48.490169 7f88dbf080 Level-0 table #13: started
-2026/11/07-00:53:48.494424 7f88dbf080 Level-0 table #13: 29309 bytes OK
-2026/11/07-00:53:48.497894 7f88dbf080 Delete type=0 #11
-2026/11/07-00:53:48.498158 7f88dbf080 Delete type=3 #10
+2026/11/08-20:33:05.833504 7f8ce5f080 Recovering log #14
+2026/11/08-20:33:05.910883 7f8ce5f080 Delete type=3 #12
+2026/11/08-20:33:05.910965 7f8ce5f080 Delete type=0 #14
+2026/11/08-20:33:05.937180 7f8bbff080 Level-0 table #18: started
+2026/11/08-20:33:05.960856 7f8bbff080 Level-0 table #18: 29408 bytes OK
+2026/11/08-20:33:06.000123 7f8bbff080 Delete type=0 #16
+2026/11/08-20:33:06.000336 7f8bbff080 Compacting 4@0 + 0@1 files
+2026/11/08-20:33:06.047955 7f8bbff080 Generated table #19@0: 32 keys, 29670 bytes
+2026/11/08-20:33:06.048011 7f8bbff080 Compacted 4@0 + 0@1 files => 29670 bytes
+2026/11/08-20:33:06.062156 7f8bbff080 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/11/08-20:33:06.062303 7f8bbff080 Delete type=2 #5
+2026/11/08-20:33:06.062440 7f8bbff080 Delete type=2 #18
+2026/11/08-20:33:06.062540 7f8bbff080 Delete type=2 #13
+2026/11/08-20:33:06.062611 7f8bbff080 Delete type=2 #8
+2026/11/08-20:33:06.062701 7f8bbff080 Manual compaction at level-0 from '\x00' @ 72057594037927935 : 1 .. '\xef\xbf\xbf' @ 0 : 0; will stop at (end)

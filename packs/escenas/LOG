@@ -1,15 +1,14 @@
-2026/11/08-20:33:05.833504 7f8ce5f080 Recovering log #14
-2026/11/08-20:33:05.910883 7f8ce5f080 Delete type=3 #12
-2026/11/08-20:33:05.910965 7f8ce5f080 Delete type=0 #14
-2026/11/08-20:33:05.937180 7f8bbff080 Level-0 table #18: started
-2026/11/08-20:33:05.960856 7f8bbff080 Level-0 table #18: 29408 bytes OK
-2026/11/08-20:33:06.000123 7f8bbff080 Delete type=0 #16
-2026/11/08-20:33:06.000336 7f8bbff080 Compacting 4@0 + 0@1 files
-2026/11/08-20:33:06.047955 7f8bbff080 Generated table #19@0: 32 keys, 29670 bytes
-2026/11/08-20:33:06.048011 7f8bbff080 Compacted 4@0 + 0@1 files => 29670 bytes
-2026/11/08-20:33:06.062156 7f8bbff080 compacted to: files[ 0 1 0 0 0 0 0 ]
-2026/11/08-20:33:06.062303 7f8bbff080 Delete type=2 #5
-2026/11/08-20:33:06.062440 7f8bbff080 Delete type=2 #18
-2026/11/08-20:33:06.062540 7f8bbff080 Delete type=2 #13
-2026/11/08-20:33:06.062611 7f8bbff080 Delete type=2 #8
-2026/11/08-20:33:06.062701 7f8bbff080 Manual compaction at level-0 from '\x00' @ 72057594037927935 : 1 .. '\xef\xbf\xbf' @ 0 : 0; will stop at (end)
+2026/11/17-03:17:09.860 2998 Recovering log #17
+2026/11/17-03:17:09.864 2998 Delete type=0 #17
+2026/11/17-03:17:09.864 2998 Delete type=3 #15
+2026/11/17-03:17:09.874 397c Level-0 table #23: started
+2026/11/17-03:17:09.878 397c Level-0 table #23: 7075 bytes OK
+2026/11/17-03:17:09.879 397c Delete type=0 #21
+2026/11/17-03:17:09.880 397c Manual compaction at level-0 from '!' @ 72057594037927935 : 1 .. '~' @ 0 : 0; will stop at '!scenes.walls!7a71c30c8180ce52.wL0wOlXfScnjhc74' @ 140 : 1
+2026/11/17-03:17:09.880 397c Compacting 1@0 + 1@1 files
+2026/11/17-03:17:09.884 397c Generated table #24@0: 80 keys, 34658 bytes
+2026/11/17-03:17:09.884 397c Compacted 1@0 + 1@1 files => 34658 bytes
+2026/11/17-03:17:09.885 397c compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/11/17-03:17:09.885 397c Delete type=2 #19
+2026/11/17-03:17:09.885 397c Delete type=2 #23
+2026/11/17-03:17:09.886 397c Manual compaction at level-0 from '!scenes.walls!7a71c30c8180ce52.wL0wOlXfScnjhc74' @ 140 : 1 .. '~' @ 0 : 0; will stop at (end)

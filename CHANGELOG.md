@@ -1,3 +1,9 @@
+# 1.5.6 — 2026-11-17 · muros y luces de Karaoke Night
+
+- «Mapa · Bouncing Benny’s»: 24 muros, 8 puertas y 12 luces, con nivel de oscuridad 0,8.
+- «Mapa · Aparcamiento de Rancho Coronado»: 4 luces y nivel de oscuridad 1.
+- Hechos por el director en su mundo y copiados con las mismas coordenadas (misma geometría de escena). Llegan al importar la escena en un mundo nuevo; una escena ya importada se conserva tal cual.
+
 # 1.5.5 — 2026-11-17 · carpetas en verde
 
 - Las carpetas del Kit (mundo y compendios) usan el verde de la paleta Edgerunners (`#70b931`) en lugar del rojo de RED, que queda para el Core.
