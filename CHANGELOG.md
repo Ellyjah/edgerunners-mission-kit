@@ -1,3 +1,8 @@
+# 1.5.8 — 2026-12-15 · Nomad V de Wrench
+
+- El Nomad V sustituye la furgoneta original de Wrench. Es un objeto de tipo vehículo con el perfil básico de coche compacto de RED. Si Wrench ya está en el mundo, selecciona «Personajes pregenerados» en «Preparar Mission Kit» para aplicar la sustitución a su ficha.
+- El objeto usa la ilustración cenital aportada por el director. El DJ puede arrastrarlo desde la sección de vehículos de Wrench a una escena para colocar esa misma imagen como loseta de 2 × 4 casillas.
+
 # 1.5.7 — 2026-11-17 · preparación pendiente de los pregenerados
 
 - Corrección H02 de la auditoría global de Codex. Si una importación se interrumpe después de crear un personaje y antes de prepararlo (armas cargadas y Humanidad inicial elegida), el siguiente intento completa esa preparación en lugar de dar el personaje por conservado.
