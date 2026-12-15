@@ -1,3 +1,8 @@
+# En preparación
+
+- Wrench lleva un Nomad V como objeto de tipo vehículo, con el perfil básico de coche compacto de RED. Si Wrench ya está en el mundo, selecciona «Personajes pregenerados» en «Preparar Mission Kit» para añadir el vehículo a su ficha.
+- El DJ puede arrastrar el Nomad V desde la sección de vehículos de Wrench a una escena para colocarlo como loseta de 2 × 4 casillas.
+
 # 1.5.7 — 2026-11-17 · preparación pendiente de los pregenerados
 
 - Corrección H02 de la auditoría global de Codex. Si una importación se interrumpe después de crear un personaje y antes de prepararlo (armas cargadas y Humanidad inicial elegida), el siguiente intento completa esa preparación en lugar de dar el personaje por conservado.
