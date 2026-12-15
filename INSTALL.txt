@@ -1,4 +1,4 @@
-EDGERUNNERS — MISSION KIT 1.5.3
+EDGERUNNERS — MISSION KIT 1.5.8
 
 Requisitos: Foundry VTT12 (probado12.343), Cyberpunk RED – Core v0.92.4 y Edgerunners 2070 >=0.6.0 con libWrapper.
 
@@ -13,6 +13,8 @@ Selecciona cualquier combinación de resúmenes y ayudas, manuales, pregenerados
 Resúmenes y ayudas crea únicamente dos journals (texto y gráfico), en «Edgerunners · Mission Kit / Ayudas del sistema», con lectura para jugadores. Si ya importaste uno, se añade el que falta. El resto queda solo para el DJ: asigna cada PJ a su jugador. The Jacket contiene spoilers del anime.
 
 Actualizar desde 1.3.0 o posterior no exige borrar los documentos del mundo. Desde 1.4.x, vuelve a marcar Karaoke Night y The Jacket para añadir sus dispositivos hackeables: solo se crean los que faltan. Se conservan sus cambios, consumos, inventario, notas, muros y ajustes. Los documentos principales se detectan como unidades completas; no se restituyen automáticamente cambios internos de sus páginas o inventarios.
+
+Desde la 1.5.8, selecciona «Personajes pregenerados» en «Preparar Mission Kit» para sustituir la furgoneta de Wrench en una ficha ya importada. Como DJ, arrastra el Nomad V desde la sección de vehículos de su ficha a la escena para colocar la loseta de 2 × 4 casillas.
 
 Mapas sin encuentros ni muros preparados; escalas aproximadas. Contenido para esta mesa, con permisos nativos de Foundry.
 
