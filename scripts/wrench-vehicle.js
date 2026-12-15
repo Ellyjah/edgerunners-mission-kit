@@ -38,8 +38,8 @@ Hooks.on('dropCanvasData', (board, data) => {
  if (!isNomadVehicle(vehicle)) return;
 
  const grid = board.scene.grid.size;
- const width = 2 * grid;
- const height = 4 * grid;
+ const width = 3 * grid;
+ const height = 6 * grid;
  const position = board.grid.getSnappedPoint(
   {x: data.x - width / 2, y: data.y - height / 2},
   {mode: CONST.GRID_SNAPPING_MODES.VERTEX},
