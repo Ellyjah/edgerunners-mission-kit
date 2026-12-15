@@ -250,6 +250,13 @@
             "asset": "assets/aids/ciberequipo-humanidad.png",
             "width": 3508,
             "height": 2480
+          },
+          {
+            "source": "assets/aids/vd-armas.png",
+            "sourceSha256": "00472f1d84868341ee6ef59d1f18865a2d1f27faf1c8847503210173f5356944",
+            "asset": "assets/aids/vd-armas.png",
+            "width": 2982,
+            "height": 2110
           }
         ]
       }
@@ -382,6 +389,32 @@
             "edition": "P03O-ayudas-sistema",
             "source": "documentos/Edgerunners/Aventuras/imagenes/ayudas/05- ciberequipo y humaninda.png",
             "sourceSha256": "5d843e63e9452f12b2a2493be1f8f41ae5cca74fea005f152808d0e582bdbd9b"
+          }
+        }
+      },
+      {
+        "_id": "14429540ccc17ef0",
+        "name": "VD de las armas",
+        "type": "image",
+        "sort": 600000,
+        "title": {
+          "show": false,
+          "level": 1
+        },
+        "ownership": {
+          "default": -1
+        },
+        "src": "modules/edgerunners-mission-kit/assets/aids/vd-armas.png",
+        "image": {
+          "caption": "VD de las armas"
+        },
+        "flags": {
+          "mission-kit-source": {
+            "module": "edgerunners-mission-kit",
+            "key": "kit:summary:visual:dv-armas",
+            "edition": "P03P-vd-armas",
+            "source": "assets/aids/vd-armas.png",
+            "sourceSha256": "00472f1d84868341ee6ef59d1f18865a2d1f27faf1c8847503210173f5356944"
           }
         }
       }

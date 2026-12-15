@@ -1,3 +1,8 @@
+# 1.5.9 — 2026-12-15 · VD de las armas
+
+- El resumen visual incorpora «06 · VD de las armas», con las tablas de ataque normal y fuego automático por distancia. Selecciona «Resúmenes y ayudas» en «Preparar Mission Kit» para añadirla a una guía que ya está en el mundo.
+- Actualiza también **Edgerunners 2070 a 0.9.2** para corregir la recarga de las dos recámaras de la Satara de Maven desde su ficha.
+
 # 1.5.8 — 2026-12-15 · Nomad V de Wrench
 
 - El Nomad V sustituye la furgoneta original de Wrench. Es un objeto de tipo vehículo con el perfil básico de coche compacto de RED. Si Wrench ya está en el mundo, selecciona «Personajes pregenerados» en «Preparar Mission Kit» para aplicar la sustitución a su ficha.
