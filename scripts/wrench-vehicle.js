@@ -1,23 +1,33 @@
 const SOURCE = 'mission-kit-source';
 const VEHICLE_KEY = 'pc:wrench:vehicle:nomad-v';
-const GRANT_FLAG = 'nomadVehicleGranted';
+const ORIGINAL_VAN_KEY = 'pc:wrench:Villefort Columbus V340-F Freight:0';
+const DRAFT_VEHICLE_IMG = 'systems/cyberpunk-red-core/icons/compendium/default/Default_Vehicle.svg';
 
 function isNomadVehicle(item) {
  return item?.type === 'vehicle' && item.flags?.[SOURCE]?.key === VEHICLE_KEY;
 }
 
-export async function grantWrenchVehicle(actor, original) {
- if (actor.flags?.[SOURCE]?.[GRANT_FLAG]) return;
+export async function replaceWrenchVan(actor, original) {
+ const provenance = actor.flags?.[SOURCE];
+ if (provenance?.nomadVehicleReplacedVan) return;
  const vehicle = original.items.find(isNomadVehicle);
  if (!vehicle) throw Error('El compendio de Wrench no contiene el Nomad V.');
 
- if (!actor.items.some(isNomadVehicle)) {
+ const existing = actor.items.find(isNomadVehicle);
+ if (!existing && !provenance?.nomadVehicleGranted) {
   const data = vehicle.toObject();
   delete data._id;
   delete data._stats;
   await actor.createEmbeddedDocuments('Item', [data], {cprIsMigrating: true});
+ } else if (existing?.img === DRAFT_VEHICLE_IMG) {
+  await existing.update({img: vehicle.img});
  }
- await actor.update({[`flags.${SOURCE}.${GRANT_FLAG}`]: true});
+
+ const originalVans = actor.items.filter(item => item.flags?.[SOURCE]?.key === ORIGINAL_VAN_KEY);
+ if (originalVans.length) {
+  await actor.deleteEmbeddedDocuments('Item', originalVans.map(item => item.id));
+ }
+ await actor.update({[`flags.${SOURCE}.nomadVehicleReplacedVan`]: true});
 }
 
 Hooks.on('dropCanvasData', (board, data) => {

@@ -1,6 +1,6 @@
 import {migrateIdentity} from './identity.js';
 import {getImportStatus,findImported} from './import-status.js';
-import {grantWrenchVehicle} from './wrench-vehicle.js';
+import {replaceWrenchVan} from './wrench-vehicle.js';
 const ID='edgerunners-mission-kit',ENGINE='edgerunners-2070';
 // Carpetas en el verde de la paleta Edgerunners (1.5.5); el Core conserva el rojo de RED.
 const COLOR='#70b931',LEGACY_COLOR='#8f2738';
@@ -113,7 +113,7 @@ export async function importBundle(options={}){
     const previous=findImported(collection,{key,uuid:original.uuid});
     if(previous){
      report.preserved[type]=(report.preserved[type]||0)+1;if(type==='JournalEntry')entries.set(key,previous);
-     if(type==='Actor'&&key==='pc:wrench')await grantWrenchVehicle(previous,original);
+     if(type==='Actor'&&key==='pc:wrench')await replaceWrenchVan(previous,original);
      // 1.5.7 (H02): un actor creado en un intento interrumpido termina aquí su preparación pendiente.
      if(type==='Actor'&&previous.flags?.['mission-kit-source']?.preparePending){await finishActor(previous,humanity);report.completed=(report.completed||0)+1;}
      continue;
