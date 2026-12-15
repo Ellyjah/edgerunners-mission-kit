@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "module": "edgerunners-mission-kit",
-  "version": "1.5.9",
+  "version": "1.5.10",
   "parts": [
     "resumen",
     "reglas",

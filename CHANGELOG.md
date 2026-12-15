@@ -1,3 +1,7 @@
+# 1.5.10 — 2026-12-15 · escala del Nomad V
+
+- Al arrastrar el Nomad V de Wrench al mapa, la nueva loseta ocupa 3 × 6 casillas. Conserva la proporción de la ilustración original. Las losetas ya colocadas conservan su tamaño.
+
 # 1.5.9 — 2026-12-15 · VD de las armas
 
 - El resumen visual incorpora «06 · VD de las armas», con las tablas de ataque normal y fuego automático por distancia. Selecciona «Resúmenes y ayudas» en «Preparar Mission Kit» para añadirla a una guía que ya está en el mundo.
