@@ -19,6 +19,7 @@ const PARTS=[
 ];
 const DEFAULT_PARTS=['resumen','reglas','manual','pregens','arsenal','karaoke'];
 const ADVENTURE_ENTRY={karaoke:'karaoke:adventure',jacket:'jacket:reference:setup'};
+const WEAPON_DV_PAGE='kit:summary:visual:dv-armas';
 // One world folder per adventure for scenes (MK-10); manual order inside each folder.
 const SCENE_SECTION={karaoke:['Karaoke Night · Escenas',1],jacket:['The Jacket · Escenas',2],generic:['Escenas comunes',3]};
 
@@ -84,6 +85,15 @@ async function finishActor(actor,humanity){
  await actor.update({'flags.mission-kit-source.-=preparePending':null});
 }
 
+async function appendWeaponDvPage(journal,original){
+ const source=original.pages.find(page=>page.flags?.['mission-kit-source']?.key===WEAPON_DV_PAGE);
+ if(!source)throw Error('Falta la página de VD de las armas en el resumen visual.');
+ if(journal.pages.some(page=>page.flags?.['mission-kit-source']?.key===WEAPON_DV_PAGE||page.src===source.src))return;
+ const data=source.toObject();delete data._id;delete data._stats;
+ data.sort=Math.max(data.sort,...journal.pages.map(page=>page.sort+100000));
+ await journal.createEmbeddedDocuments('JournalEntryPage',[data]);
+}
+
 // Accepts {parts:[...], humanity} (1.1) or the 1.0 form {adventure, includeLibrary, humanity}.
 export async function importBundle(options={}){
  let parts=options.parts;const humanity=options.humanity??'creation';
@@ -113,6 +123,7 @@ export async function importBundle(options={}){
     const previous=findImported(collection,{key,uuid:original.uuid});
     if(previous){
      report.preserved[type]=(report.preserved[type]||0)+1;if(type==='JournalEntry')entries.set(key,previous);
+     if(type==='JournalEntry'&&key==='kit:summary:visual')await appendWeaponDvPage(previous,original);
      if(type==='Actor'&&key==='pc:wrench')await replaceWrenchVan(previous,original);
      // 1.5.7 (H02): un actor creado en un intento interrumpido termina aquí su preparación pendiente.
      if(type==='Actor'&&previous.flags?.['mission-kit-source']?.preparePending){await finishActor(previous,humanity);report.completed=(report.completed||0)+1;}

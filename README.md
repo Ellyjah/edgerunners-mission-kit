@@ -5,7 +5,7 @@ Módulo para **Foundry VTT 12** con el contenido del Mission Kit adaptado a **Cy
 ## Qué hace
 
 **Contenido** (nueve compendios)
-- **Resúmenes y ayudas:** resumen de reglas (siete páginas, 25 tablas) y guía visual de Night City 2076 con cinco páginas de imagen. Ambos se agrupan en «Ayudas del sistema». Los jugadores pueden leerlos.
+- **Resúmenes y ayudas:** resumen de reglas (siete páginas, 25 tablas) y guía visual de Night City 2076 con seis páginas de imagen, incluida «VD de las armas». Ambos se agrupan en «Ayudas del sistema». Los jugadores pueden leerlos.
 - **Guía del DJ**, **Libro de reglas** y **Manual del edgerunner**: los dos manuales del Mission Kit, por apartados.
 - **Aventuras:** Karaoke Night y The Jacket, para el DJ. The Jacket contiene revelaciones del anime.
 - **Escenas y mapas:** 29 escenas, todas visibles en la barra de navegación.

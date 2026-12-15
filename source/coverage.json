@@ -368,14 +368,14 @@
   },
   "counts": {
     "journals": 27,
-    "pages": 169,
+    "pages": 170,
     "textPages": 164,
-    "imagePages": 5,
+    "imagePages": 6,
     "actors": 22,
     "items": 47,
     "embeddedActorItems": 880,
     "scenes": 29,
-    "summaryPages": 12,
+    "summaryPages": 13,
     "summaryTables": 25,
     "summaryCells": 800,
     "summaryJournals": 2
@@ -436,9 +436,16 @@
         "asset": "assets/aids/ciberequipo-humanidad.png",
         "width": 3508,
         "height": 2480
+      },
+      {
+        "source": "assets/aids/vd-armas.png",
+        "sourceSha256": "00472f1d84868341ee6ef59d1f18865a2d1f27faf1c8847503210173f5356944",
+        "asset": "assets/aids/vd-armas.png",
+        "width": 2982,
+        "height": 2110
       }
     ],
-    "pages": 5,
+    "pages": 6,
     "folder": "Ayudas del sistema"
   },
   "importDetection": {
